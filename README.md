@@ -17,6 +17,8 @@ Start with Mini. In the linked position Kite can battle either Orun or Sola. Sel
 
 ## Print a prototype
 
+**[Bambu Studio projects and slice checks](https://andrinr.github.io/chimera/Print.html)** are available for the A1, P1P, P1S, X1 and X1 Carbon. Start with the matching side snap project. Each pack contains five sample plates, five Mini plates, four Medium additions and four optional case parts. These editable projects include support settings. Verify your printer and filament before slicing. The sample layouts in this repository supersede the original 0.22 tile tests.
+
 The [Mini pack](https://andrinr.github.io/chimera/Mini.zip) contains five plates. Keep those pieces and add the four [Medium upgrade plates](https://andrinr.github.io/chimera/Medium.zip) to expand. The [travel case](https://andrinr.github.io/chimera/Travel-case.zip) is optional and sized for the larger collection. Pad empty positions before transporting the smaller sets.
 
 Test the [side snap](https://andrinr.github.io/chimera/Side-fit.zip) and [100% tile and mechanism samples](https://andrinr.github.io/chimera/Tile-tests.zip) with the intended filament first. Check support removal, socket fit, wheel rotation and tile release by hand. The files are prototypes. Physical fit and durability still need testing.
