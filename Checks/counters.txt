@@ -1,0 +1,1 @@
+16 health readings. Bore radial clearance 0.30 mm, headroom 0.30 mm. Crown low 33, raised 40, turning at 42 mm. No CAD overlap.

@@ -1,0 +1,22 @@
+{
+  "games": 32768,
+  "north": 49.94,
+  "median": 6.0,
+  "p90": 9.0,
+  "late": 37.73,
+  "comeback": 35.96,
+  "unresolved": 0.0,
+  "empty": 0.0,
+  "draws": 3.2,
+  "sides": 33.14,
+  "draftWin": {
+    "Tessel": 49.34,
+    "Orun": 50.31,
+    "Cairn": 53.8,
+    "Sola": 48.96,
+    "Keel": 52.04,
+    "Yarrow": 49.23,
+    "Kite": 49.97,
+    "Tarn": 47.12
+  }
+}

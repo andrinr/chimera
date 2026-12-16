@@ -1,0 +1,8 @@
+Mini 8 creature and 10 upgrade keyword cards
+Medium 12 creature and 16 upgrade keyword cards
+{
+  steps: 1154,
+  prompts: 71,
+  candidates: 168,
+  example: { gi: 8, at: 18, seat: 1, kind: 1 }
+}

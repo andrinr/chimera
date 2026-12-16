@@ -1,0 +1,5 @@
+Guide links and ZIP integrity passed
+Mini offline rules and six shared actions verified
+Mini 5 plates verified against mesh triangle counts and color quantities. 93 pieces cumulative
+Medium offline rules and six shared actions verified
+Medium 4 plates verified against mesh triangle counts and color quantities. 140 pieces cumulative

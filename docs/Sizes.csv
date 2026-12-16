@@ -1,0 +1,5 @@
+Scale_percent,Pitch_mm,Parts,Plates,Mid_run_changes,Spool_changes,A1_hours_with_setup,P1_X1_hours_with_setup,Machine_hours_excl_setup,Elapsed_hours,PLA_g,No_case_elapsed_hours
+100,40.0,209,16,14,2,84.05,21.93,103.32,84.05,948.13,41.22
+90,36.0,209,16,14,2,56.0,17.82,71.15,56.0,767.22,33.34
+80,32.0,209,13,11,2,44.43,14.29,56.55,44.43,564.79,26.28
+75,30.0,209,12,10,2,37.49,12.67,48.16,37.49,476.29,22.29

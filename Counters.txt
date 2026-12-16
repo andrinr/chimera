@@ -1,0 +1,25 @@
+CHIMERA 0.20   /   NEXUS AND SPARK BANK
+
+The lantern tower uses a scalloped crown. Use the matching Bastion and Crown files together. Hold the crown by the rim and keep the spire tips clear.
+
+Print at 100% in millimeters, flat as supplied. Each STL is a single part. The following quantities cover the full 59-tile collection. For Mini and Medium follow the format inventory. The grouped plates in the main project already include these pieces.
+
+2 × Gate/Spindle (white)
+2 × Gate/Health (white)
+2 × Gate/Bastion (one teal and one copper)
+2 × Gate/Crown (white)
+6 × Map/Spark (gold)
+16 × Markers/Venom (white)
+4 × Markers/Lock (white)
+4 × Markers/Used (white)
+1 × Markers/Lead (white)
+
+Start with one Nexus. Use the revised Bastion with the square socket underneath. Slip Health over the spindle. Match the notches on the foot and the Bastion and seat the square key. The wheel must rotate freely and the body should stay put. Read the number between the two notches. Start at 7 for Mini, 11 for Medium or 15 for the full collection. Each face is one point. Stop at 0. The wheel is free turning with no click stops. If desired, rub contrasting paint into the digits only.
+
+Seat the crown pegs in the deep holes. To expose the Nexus lift the crown 9 mm, turn it 90 degrees and lower 2 mm. Set it high when your opponent holds a seal. Set it low again when they lose their last seal. The crown never changes the reading. Test the dial in both positions before printing the second set. Nominal radial clearance is 0.30 mm. These parts have been checked digitally only.
+
+Place two spark coins on the board and give each player two more. Pay sparks into a common bank. Take a board coin when collected. At refresh return all held coins to the bank, then take two each. Board coins remain in place until collected.
+
+Triangles track poison. Squares track locked parts. Give one ring to each player for their unused reserve, one to Sola after her first return and one to a spent Shield Fan. The leader takes the solid hexagon and passes it at dusk.
+
+Before travel, set both crowns LOW. Stack the pieces under the four Hatchlings in the field tray, from back to front. The first well takes all six sparks. The next two each take eight triangles. The fourth takes four squares, four rings and the leader. Seat the Hatchlings above them. To empty the wells, remove the large pieces first and invert the tray over a soft surface.

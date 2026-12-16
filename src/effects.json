@@ -1,0 +1,258 @@
+{
+ "units": {
+  "2": [
+   [
+    "When another creature falls",
+    "Attack",
+    "+1",
+    "Keep each bonus, up to +3 total."
+   ]
+  ],
+  "3": [
+   [
+    "Always",
+    "Share",
+    "",
+    "Adjacent allies gain your ★ effects. Check movement bonuses when a move starts."
+   ]
+  ],
+  "6": [
+   [
+    "Normal move",
+    "Move",
+    "1",
+    "Before bonuses. Orun cannot Dash. Allies can still move him."
+   ]
+  ],
+  "7": [
+   [
+    "Act",
+    "Lock",
+    "1",
+    "Choose an adjacent enemy’s upgrade. It cannot be used or sacrificed through dusk.",
+    1
+   ]
+  ],
+  "8": [
+   [
+    "After moving",
+    "Shift",
+    "",
+    "One ally that started beside Cairn may enter his old hex if legal. A swapped ally cannot move twice."
+   ]
+  ],
+  "9": [
+   [
+    "First fall · Dusk",
+    "Return",
+    "2",
+    "Return spent on your first free IN hex in board order. If full, try again next dusk."
+   ]
+  ],
+  "11": [
+   [
+    "Always",
+    "Attack",
+    "+1",
+    "For each empty top socket. Recount when a part joins or leaves."
+   ]
+  ],
+  "12": [
+   [
+    "Act · Once per round",
+    "Ready",
+    "1",
+    "Choose a spent ally within 2 hexes, or Iri herself on a seal. Close her eye.",
+    1
+   ]
+  ],
+  "13": [
+   [
+    "Act",
+    "Heal",
+    "2",
+    "Another wounded ally within 2 hexes.",
+    1
+   ],
+   [
+    "Or · Act",
+    "Heal",
+    "2",
+    "Yarrow herself if wounded.",
+    1
+   ]
+  ],
+  "14": [
+   [
+    "After a battle you start or a Nexus strike",
+    "Shift",
+    "",
+    "If Kite survives, she may step one legal hex."
+   ]
+  ],
+  "15": [
+   [
+    "Act",
+    "Shift",
+    "",
+    "Pull an enemy exactly 2 hexes away into a legal hex beside both of you.",
+    1
+   ]
+  ],
+  "16": [
+   [
+    "On a seal",
+    "Attack",
+    "+2",
+    "Applies when attacking and defending."
+   ]
+  ]
+ },
+ "parts": {
+  "1": [
+   [
+    "Always",
+    "Cross",
+    "",
+    "Water and mountains. The first move each round can fly over creatures. Land on an empty hex."
+   ]
+  ],
+  "2": [
+   [
+    "Normal move",
+    "Move",
+    "+1",
+    "One extra hex."
+   ],
+   [
+    "Always",
+    "Cross",
+    "",
+    "Water."
+   ]
+  ],
+  "3": [
+   [
+    "Act · Burrow",
+    "Shift",
+    "",
+    "Move up to 3 more hexes to any legal empty hex. Ignore the intervening hexes.",
+    1
+   ]
+  ],
+  "4": [
+   [
+    "Act · Swap",
+    "Shift",
+    "",
+    "Trade places with an adjacent creature. Both must be able to enter.",
+    1
+   ],
+   [
+    "Always",
+    "Cross",
+    "",
+    "Mountains."
+   ]
+  ],
+  "7": [
+   [
+    "In battle",
+    "Block",
+    "1",
+    "Reduce each incoming battle hit by 1."
+   ]
+  ],
+  "8": [
+   [
+    "In battle",
+    "Hit",
+    "first",
+    "Resolve the hit and any save. Only a survivor hits back."
+   ]
+  ],
+  "9": [
+   [
+    "At dusk",
+    "Heal",
+    "1",
+    "Restore the wearer before scoring seals."
+   ]
+  ],
+  "10": [
+   [
+    "Lethal damage",
+    "Save",
+    "2",
+    "Sacrifice this part to survive at 2, even below −1."
+   ]
+  ],
+  "11": [
+   [
+    "React · Once per round",
+    "Block",
+    "",
+    "Cancel an enemy lock, pull or swap targeting you. The enemy still spends the action.",
+    1
+   ]
+  ],
+  "12": [
+   [
+    "React · Once per round",
+    "Guard",
+    "",
+    "Take a neighboring ally’s battle hit. Use your own defenses."
+   ]
+  ],
+  "13": [
+   [
+    "Always",
+    "Attack",
+    "+1",
+    "While fitted."
+   ]
+  ],
+  "15": [
+   [
+    "After defending",
+    "Hit",
+    "1",
+    "Damage the attacker even if the wearer fell or sacrificed this part."
+   ]
+  ],
+  "17": [
+   [
+    "Nexus strike",
+    "Hit",
+    "+2",
+    "Add 2 before applying the one-damage limit without a seal."
+   ]
+  ],
+  "19": [
+   [
+    "After starting a battle · Once per round",
+    "Hit",
+    "1",
+    "If both survive, you may deal 1 more damage to that enemy.",
+    1
+   ]
+  ],
+  "23": [
+   [
+    "Act",
+    "Heal",
+    "1",
+    "Choose yourself or an adjacent wounded ally.",
+    1
+   ]
+  ],
+  "24": [
+   [
+    "After moving at least 1 hex normally · Once per round",
+    "Shift",
+    "",
+    "Before a Pass or Nexus strike, you may move an adjacent ally from a non-seal hex to a free seal beside them."
+   ]
+  ]
+ }
+}

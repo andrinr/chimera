@@ -1,0 +1,2 @@
+Flat back Z 64.57 under field Z 64.8. Grid underside 62.60999999999999 above tallest feature 61.8.
+16 tapered pilots, 0.38 mm shoulder gap. 4 carrier stops, 0.45 mm gap. Lateral pilot clearance 0.44 mm on each side of 3.60 mm slots.

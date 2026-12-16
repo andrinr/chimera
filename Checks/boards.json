@@ -1,0 +1,51 @@
+{
+  "Mini": [
+    {
+      "gap": 1,
+      "games": 2520,
+      "north": 49.67,
+      "median": 6.0,
+      "late": 38.93,
+      "draws": 3.1,
+      "unresolved": 0.0
+    },
+    {
+      "gap": 2,
+      "games": 1680,
+      "north": 47.78,
+      "median": 5.0,
+      "late": 36.9,
+      "draws": 2.32,
+      "unresolved": 0.0
+    }
+  ],
+  "Medium": [
+    {
+      "gap": 1,
+      "games": 45136,
+      "north": 49.12,
+      "median": 7.0,
+      "late": 36.0,
+      "draws": 1.42,
+      "unresolved": 0.0
+    },
+    {
+      "gap": 2,
+      "games": 42560,
+      "north": 48.26,
+      "median": 7.0,
+      "late": 36.77,
+      "draws": 1.16,
+      "unresolved": 0.0
+    },
+    {
+      "gap": 3,
+      "games": 33152,
+      "north": 47.71,
+      "median": 7.0,
+      "late": 39.43,
+      "draws": 1.48,
+      "unresolved": 0.0
+    }
+  ]
+}

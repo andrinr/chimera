@@ -1,0 +1,4 @@
+Mini {'White': 52, 'Teal': 15, 'Copper': 15, 'Gold': 11}
+Medium {'White': 31, 'Teal': 8, 'Copper': 8, 'Gold': 0}
+Element-list {'White': 136, 'Teal': 31, 'Copper': 31, 'Gold': 11}
+32 painted portraits with both anatomical accents, neutral body and team dials.

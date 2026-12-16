@@ -1,0 +1,2 @@
+Mini 4200 layouts verified for ID roundtrip, counters, tile quantities, paths and WASM parity. 210 match replay checkpoints tested.
+Medium 120848 layouts verified for ID roundtrip, counters, tile quantities, paths and WASM parity. 2158 match replay checkpoints tested.

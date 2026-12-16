@@ -1,0 +1,26 @@
+{
+  "games": 32768,
+  "north": 49.2,
+  "median": 7.0,
+  "p90": 11.0,
+  "late": 34.5,
+  "comeback": 45.03,
+  "unresolved": 0.0,
+  "empty": 0.0,
+  "draws": 1.41,
+  "sides": 53.9,
+  "draftWin": {
+    "Veyr": 48.16,
+    "Tessel": 49.85,
+    "Orun": 54.79,
+    "Burr": 47.96,
+    "Cairn": 49.85,
+    "Sola": 48.95,
+    "Keel": 49.54,
+    "Iri": 49.15,
+    "Yarrow": 50.2,
+    "Kite": 48.67,
+    "Scree": 46.57,
+    "Tarn": 54.31
+  }
+}

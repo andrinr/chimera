@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimera · Playtest notebook</title>
+<style>
+:root{--ink:#142e48;--navy:#113455;--blue:#15578e;--line:#b2cada;--green:#00695f;--mono:ui-monospace,Menlo,Consolas,monospace}*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,sans-serif;background:linear-gradient(#346ba010 1px,transparent 1px),linear-gradient(90deg,#346ba010 1px,transparent 1px),#f3f8fb;background-size:24px 24px}
+main,nav{width:min(920px,92%);margin:auto}header{background:var(--navy);color:white}nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}nav{min-height:62px;justify-content:space-between}nav b{font:700 17px var(--mono);letter-spacing:2px}nav a{color:#9ee9db}
+main{padding:38px 0 80px}a{color:var(--blue);font-weight:650;text-underline-offset:3px}h1,h2,h3,summary{font:700 22px/1.22 var(--mono);letter-spacing:-.035em;margin:6px 0 14px}h1{font-size:clamp(32px,6vw,54px)}h3{font-size:18px;margin-top:20px}
+p{margin:6px 0 16px;max-width:78ch}small{color:var(--blue);font:700 12px var(--mono);letter-spacing:1px;text-transform:uppercase}
+section,details{background:white;border:1px solid var(--line);padding:clamp(16px,3.5vw,30px);margin:20px 0}details details{background:#f4f9fc;padding:15px;margin:12px 0}
+summary{cursor:pointer;margin:0;font-size:18px}summary+*{margin-top:18px}details[open]>summary{margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fields{grid-template-columns:repeat(3,minmax(0,1fr))}label{font-weight:600;display:block}
+input,select,textarea,button,.action{font:inherit;border:1px solid #83a4be;color:inherit;border-radius:3px;background:white;padding:9px 11px}input,select,textarea{display:block;width:100%;margin-top:6px;font-weight:400}
+textarea{resize:vertical;min-height:75px;line-height:1.4}button,.action{font-weight:650;cursor:pointer;color:var(--blue);text-decoration:none;font-size:14px}
+.primary{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #e49e43;outline-offset:3px}button:hover,.action:hover{background:#e1eef8;color:var(--ink)}
+.question{display:block;margin:18px 0}.question span{color:var(--green);font:700 14px var(--mono);margin-right:8px}
+p.note,li,td,th{font-size:14px}p.note{color:#405d72}.hint{background:#e6f5f2;padding:14px 16px;border-left:4px solid #147d74}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);text-align:right;padding:9px 8px;white-space:nowrap}th{background:#edf5fa}td:first-child,th:first-child{text-align:left;white-space:normal}li{margin:9px 0}
+#status{font-size:14px;color:var(--green)}fieldset{border:0;padding:0;margin:12px 0}legend{font-weight:600}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}nav b{font-size:14px}nav a{font-size:14px}main{padding-top:24px}}
+@media print{header,button,.row,.private,#status{display:none!important}body{background:white;font-size:10pt}main{width:100%;padding:0}section{padding:10px;margin:10px 0}h1{font-size:22pt}.question,.grid{break-inside:avoid}textarea{border:0;border-bottom:1px solid #979797;resize:none;min-height:44px}h2{font-size:15pt}}
+</style></head><body>
+<header><nav><b>⬡ CHIMERA</b><a href="index.html#lab" target="_blank">Open the game guide ↗</a></nav></header>
+<main><small>Field notes &nbsp; / &nbsp; 0.20</small>
+<h1>How did the game feel?</h1>
+<p>Play one game, then take five minutes to answer independently. If you have time, swap sides on the same board. Try to describe what happened before suggesting a rule change.</p>
+<form id="notes">
+<section><small>01 &nbsp; / &nbsp; Session</small><h2>What did you play?</h2>
+<div class="grid fields">
+<label>Format<select id="format" name="Format"><option>Mini</option><option>Medium</option></select></label>
+<label>Board number<input id="board" name="Board" type="number" min="0" placeholder="Optional"></label>
+<label>Seat<select name="Seat"><option value="">Choose…</option><option>North</option><option>South</option><option>Observer</option></select></label>
+<label>Match<select name="Match"><option value="">Choose…</option><option>Tabletop</option><option>Browser vs CPU</option><option>Replay takeover</option><option>Watched a replay</option></select></label>
+<label>Experience<select name="Experience"><option value="">Choose…</option><option>First game</option><option>2–5 games</option><option>6+ games</option></select></label>
+<label>Result<select name="Result"><option value="">Choose…</option><option>Won</option><option>Lost</option><option>Drew</option><option>Stopped early</option><option>Observed</option></select></label>
+<label>Last round<input min="1" type="number" name="Last round"></label>
+<label>Minutes played<input min="0" type="number" name="Minutes played"></label>
+<label>Opponent or style<input name="Opponent style" placeholder="Optional"></label>
+</div>
+<div class="row" style="margin-top:18px"><a target="_blank" class="action primary" id="start" href="replay.html?format=mini&amp;play=1">Play this format ↗</a><button type="button" id="print">Print questionnaire</button></div>
+</section>
+<section><small>02 &nbsp; / &nbsp; First impressions</small><h2>Tell us about a moment</h2>
+<div id="core"></div>
+<div class="grid">
+<label>Overall enjoyment<select name="Enjoyment"><option value="">Choose…</option><option>1 · Very low</option><option>2 · Low</option><option>3 · Mixed</option><option>4 · High</option><option>5 · Very high</option></select></label>
+<label>Decision difficulty<select name="Decision difficulty"><option value="">Choose…</option><option>Much too easy</option><option>A little easy</option><option>About right</option><option>A little hard</option><option>Overwhelming</option></select></label>
+<label>Game length<select name="Pacing"><option value="">Choose…</option><option>Too short</option><option>About right</option><option>Too long</option></select></label>
+<label>Play again?<select name="Play again"><option value="">Choose…</option><option>Definitely not</option><option>Probably not</option><option>Unsure</option><option>Probably</option><option>Definitely</option></select></label>
+</div></section>
+<details id="follow"><summary>03 &nbsp; / &nbsp; Follow-up questions</summary><p>Pick two or three that apply. Skip anything you didn’t encounter.</p><div id="topics"></div></details>
+<section><h2>Keep your feedback</h2>
+<p class="note">No names needed. Nothing is sent or stored automatically. Save your answers before closing this page. Use a fresh copy for the next player.</p>
+<div class="row"><button class="primary" type="button" id="download">Download answers</button><button type="button" id="copy">Copy answers</button><span role="status" id="status"></span></div>
+<textarea id="manual" hidden readonly aria-label="Feedback for manual copying"></textarea>
+</section></form>
+<details class="private"><summary>Two positions to try after answering</summary>
+<p>Both puzzles start with South to act. Decide on your move before opening the comparisons. Taking over uses the built-in bot for future replies, so it may play a different line.</p>
+<h3>Mini · 2132 · Round 3</h3>
+<p>North has one Nexus health left. Yarrow is injured on the center seal. Which creature should act first, and which one do you want available at dusk?</p>
+<div class="row">__MINI__</div>
+<details><summary>Compare the alternatives</summary>
+<p>Moving Sola immediately led to a 1–0 loss. Waiting with Yarrow or healing her in place kept Sola available to retake the seal after Yarrow fell. Both won 2–0. Only 3 of 47 legal actions won with these replies. Waiting and healing led to the same finish, so order mattered more than the heal here.</p>
+<div class="row">__MINILINES__</div></details>
+<h3>Medium · 14349 · Round 6</h3>
+<p>North has three health, South has two. Tessel is in range to strike. Which reply could end the game before dusk? What would you do with Burr and Scree?</p>
+<div class="row">__MEDIUM__</div>
+<details><summary>Compare the alternatives</summary>
+<p>Striking first let Kite end the game for North. Blocking H4 with Burr first bought South time. In that line attacking Keel led to a simultaneous draw. Pulling Kite off the center seal let South win with one health.</p>
+<div class="row">__MEDIUMLINES__</div></details>
+<p class="note">Selected examples, outside the tournament averages. Flint played the earlier Ridge strategy in Mini. The Medium line was chosen by Ridge against the earlier River strategy.</p>
+</details>
+<details class="private" id="report"><summary>Facilitator notes and results · open after play</summary>
+__REPORT__
+</details>
+</main>
+<script>
+const by=id=>document.getElementById(id),form=by('notes');
+const prompts=[
+ 'What moment do you remember most? How did it feel?',
+ 'Which decision took the most thought? What were your alternatives?',
+ 'When, if ever, did you feel you knew who would win? What happened next?',
+ 'Which symbol or rule, if any, made you stop? What did you think it meant?',
+ 'If you played again, what would you try differently? What would you keep or change about the game?'
+];
+const topics=[
+ 'When the creatures crowded together, how could you tell who owned each one? What did the gold pieces mean to you?',
+ 'Which ability could you work out from its printed marks? What did you still need to look up?',
+ 'Which two pieces did you plan to use together? When could your opponent first see it coming, and what could they do?',
+ 'How did the draft affect your plan? Was there a pick you felt unable to pass up?',
+ 'When did you attach an upgrade or save it? What made a top socket, side tool or graft worth using?',
+ 'How did terrain, sparks or springs affect your route? Which tiles did you ignore?',
+ 'What did you expect a Nexus strike to do? How did the seals affect your choice?',
+ 'How did the creatures on your team change one another’s usefulness? If you had Iri or Yarrow, when did you use their ability or leave it unused?',
+ 'After losing a creature, what options did you see for getting back into the game? Did salvage or a reserve matter?',
+ 'Could you tell whose turn it was, which creatures were ready and what would cost a spark? Give an example.',
+ 'Before confirming a move, what did you expect to spend, keep or lose? Did the result match the preview?',
+ 'On the table, which dial, connector, tile or marker was awkward to use or hard to read? What worked well?',
+ 'If you swapped sides or tried both sizes, which experience did you prefer, and why?'
+];
+for(const [id,texts] of [['core',prompts],['topics',topics]])texts.forEach((q,i)=>{
+ const label=document.createElement('label');label.className='question';label.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span>'+q;
+ const area=document.createElement('textarea');area.name=q;area.rows=2;label.append(area);by(id).append(label)
+});
+const params=new URLSearchParams(location.search);
+if(params.get('format')==='medium')by('format').value='Medium';
+if(/^\d+$/.test(params.get('board')||''))by('board').value=params.get('board');
+function update(){
+ const s=by('format').value.toLowerCase(),b=by('board')
+ b.max=s==='mini'?4199:120847
+ const link=by('start');link.href='replay.html?play=1&format='+s+(b.value?'&board='+b.value:'')
+ link.textContent='Play '+by('format').value+(b.value?' · '+b.value:'')+' ↗'
+}
+by('start').onclick=e=>{if(!by('board').reportValidity())e.preventDefault()}
+by('board').oninput=by('format').onchange=update;update()
+form.onsubmit=e=>e.preventDefault();
+const text=()=>['CHIMERA 0.20 · Playtest',...Array.from(new FormData(form)).filter(([,v])=>v.trim()).map(([k,v])=>k+'\n'+v.trim())].join('\n\n');
+by('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(text());by('status').textContent='Answers copied.'}
+ catch{by('manual').hidden=false;by('manual').value=text();by('manual').select();by('status').textContent='Copy the selected text below.'}
+}
+by('download').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text()],{type:'text/plain;charset=utf-8'}));
+ a.download='Chimera-'+by('format').value+'-'+(by('board').value||'session')+'-feedback.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+by('print').onclick=()=>{const was=by('follow').open;by('follow').open=true;window.print();by('follow').open=was};
+if(location.protocol==='file:'&&!location.pathname.endsWith('/dist/Playtest.html')){
+  const base=document.createElement('base');base.href='http://127.0.0.1:8396/';document.head.prepend(base);update()
+}
+if(location.hash==='#report'){by('report').open=true;by('report').scrollIntoView()}
+</script></body></html>

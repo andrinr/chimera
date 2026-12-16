@@ -1,0 +1,26 @@
+{
+  "mini": {
+    "board": 3072,
+    "first": 0,
+    "at": 11,
+    "side": 1,
+    "who": "Ridge",
+    "round": 3,
+    "lines": [
+      "Cairn from C5 to B3 · direct strike",
+      "Kite from H4 to E3 · move or hold"
+    ]
+  },
+  "medium": {
+    "board": 50351,
+    "first": 2,
+    "at": 27,
+    "side": 1,
+    "who": "Ridge",
+    "round": 5,
+    "lines": [
+      "Kite from H5 to F3 · move or hold",
+      "Scree from F5 to E6 · pull"
+    ]
+  }
+}

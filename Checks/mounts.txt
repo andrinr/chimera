@@ -1,0 +1,23 @@
+Rotor 1 radius 9.416395 mm
+Rotor 11 radius 9.399748 mm
+Rotor 19 radius 9.404619 mm
+Rotor 24 radius 9.4 mm
+Test block and all three detents fit. Rigid withdrawal and upward shift encounter stops.
+Body 1 2 tops rail
+Body 2 3 tops rail
+Body 3 2 tops rail
+Body 4 2 tops top only
+Body 5 1 tops rail
+Body 6 1 tops rail
+Body 7 1 tops rail
+Body 8 2 tops rail
+Body 9 1 tops rail
+Body 10 2 tops rail
+Body 11 3 tops rail
+Body 12 3 tops top only
+Body 13 2 tops rail
+Body 14 2 tops rail
+Body 15 1 tops rail
+Body 16 2 tops rail
+30 top sockets. All key checks and all 14 side sockets passed seating, assumed inward deflection and rigid retention checks.
+Reversible adapter fits all 16 hosts and accepts all 20 top clips.

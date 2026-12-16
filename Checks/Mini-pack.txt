@@ -1,0 +1,5 @@
+5 plates
+Copper Detail 13.82
+Gold Detail 3.8
+Teal Detail 13.82
+White Detail 42.33

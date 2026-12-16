@@ -1,0 +1,34 @@
+Map/Spark clear on plain at 0 1.5
+Map/Spring clear on plain at -3 2.1
+Gate/Spindle clear on plain at 0 2.1
+Both cases clear seated grid
+ElementBodies/01-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/02-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/03-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/04-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/05-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/06-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/07-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/08-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/09-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/10-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/11-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/12-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Eye/Shutter clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Eye/Pin clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/13-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/14-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/15-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+ElementBodies/16-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Shoe clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/01-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Pin clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Shoe clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/11-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Pin clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Shoe clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/24-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Pin clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Shoe clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/19-* clear seated and at 1.5, 3.8, 7 and 12 mm lift
+Rail/Pin clear seated and at 1.5, 3.8, 7 and 12 mm lift

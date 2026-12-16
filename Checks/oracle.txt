@@ -1,0 +1,42 @@
+Eye/Oracle 14590.1 mm3 OK
+Eye/Pin 91.9 mm3 OK
+Eye/Shutter 291.2 mm3 OK
+pivot in bore 0
+mask / shutter 0 0
+pin / shutter 0 0
+mask / shutter 10 0
+pin / shutter 10 0
+mask / shutter 20 0
+pin / shutter 20 0
+mask / shutter 30 0
+pin / shutter 30 0
+mask / shutter 40 0
+pin / shutter 40 0
+mask / shutter 50 0
+pin / shutter 50 0
+mask / shutter 60 0
+pin / shutter 60 0
+mask / shutter 70 0
+pin / shutter 70 0
+mask / shutter 80 0
+pin / shutter 80 0
+mask / shutter 90 0
+pin / shutter 90 0
+mask / shutter 100 0
+pin / shutter 100 0
+mask / shutter 110 0
+pin / shutter 110 0
+mask / shutter 120 0
+pin / shutter 120 0
+mask / shutter 130 0
+pin / shutter 130 0
+mask / shutter 140 0
+pin / shutter 140 0
+mask / shutter 150 0
+pin / shutter 150 0
+mask / shutter 160 0
+pin / shutter 160 0
+mask / shutter 170 0
+pin / shutter 170 0
+mask / shutter 180 0
+pin / shutter 180 0

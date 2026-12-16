@@ -1,0 +1,111 @@
+{
+  "sola": {
+    "slug": "mini",
+    "board": 3238,
+    "seats": [
+      "Flint",
+      "River"
+    ],
+    "index": 5,
+    "at": 16,
+    "round": 3,
+    "note": [
+      3,
+      22,
+      -1,
+      -1,
+      -1,
+      4,
+      2,
+      0,
+      1,
+      2,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  "swing": {
+    "slug": "mini",
+    "board": 3755,
+    "seats": [
+      "River",
+      "Ridge"
+    ],
+    "index": 6,
+    "at": 37,
+    "round": 7,
+    "note": [
+      7,
+      22,
+      -1,
+      -1,
+      -1,
+      0,
+      1,
+      0,
+      1,
+      2,
+      2,
+      1,
+      0,
+      2
+    ]
+  },
+  "mirror": {
+    "slug": "medium",
+    "board": 117023,
+    "seats": [
+      "River",
+      "Flint"
+    ],
+    "index": 7,
+    "at": 31,
+    "round": 5,
+    "note": [
+      5,
+      15,
+      7,
+      4,
+      28,
+      6,
+      2,
+      3,
+      0,
+      3,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "rush": {
+    "slug": "medium",
+    "board": 61250,
+    "seats": [
+      "Flint",
+      "River"
+    ],
+    "index": 8,
+    "at": 19,
+    "round": 4,
+    "note": [
+      4,
+      1,
+      0,
+      -1,
+      48,
+      10,
+      0,
+      2,
+      1,
+      2,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  "offset": 8
+}

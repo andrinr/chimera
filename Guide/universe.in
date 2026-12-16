@@ -1,0 +1,19 @@
+<section id="elements" class="wrap chapter">
+<small>04 &nbsp; / &nbsp; The forces</small><h2>Forces and compatibility</h2>
+<p>Sola carries Fire and Nature. Orun carries Fire and Stone. Both can use Blood Siphon. Only Sola can naturally grow a Second Heart.</p>
+<div id="forces">__CRESTS__</div>
+<p>Read the cuts on the chest from left to right. Sola and Second Heart both carry the split flame and the leaf. An unmarked upgrade is Common. You can read the entire set in a single color.</p>
+<div id="bodies"><small>Field identification</small><h3>Recognizing all sixteen creatures</h3>
+<p>Compare the bodies above the shared dial base. Select a name to turn the model in 3D. Use white for every body, then fit the axle and two dials in the owner’s color. Keep all joints bare.</p>
+<div class="buttons" id="bodyTabs"><button class="active">01 – 04</button><button>05 – 08</button><button>09 – 12</button><button>13 – 16</button></div>
+__BODYGALLERY__</div>
+<div class="study" id="forms"><h3>Reading a hybrid silhouette</h3><p>Choose two forces. The three sculpts share a single body and the same white material. Look for one force in the high crest and the other in the lower limbs. These are shape studies. The playable creatures vary their proportions and anatomy as well.</p>
+<div class="buttons" id="crosses"><button>Fire + Nature</button><button>Fire + Stone</button><button>Fire + Wind</button><button>Nature + Stone</button><button>Nature + Wind</button><button>Stone + Wind</button></div>
+<div class="studyRow"><figure><img id="parentA" alt=""><figcaption id="forceA"></figcaption></figure><figure><img id="offspring" alt=""><figcaption id="forceC"></figcaption></figure><figure><img id="parentB" alt=""><figcaption id="forceB"></figcaption></figure></div>
+<p class="answer" id="crossText" aria-live="polite"></p></div>
+<figure class="keepers"><img src="art/keepers.png" loading="lazy" alt="Yarrow, Sola and Kite on their playable bases"><figcaption>From left to right, Yarrow carries a split canopy, Sola has two flame wings and Kite has four open wings.</figcaption></figure>
+<div class="pairStudy"><figure><img src="art/card9.png" alt="Carved flame and leaf on Sola"><figcaption>Sola · Fire + Nature</figcaption></figure><figure><img src="art/card26.png" alt="Matching flame and leaf on the clip shoulder"><figcaption>Second Heart · Fire + Nature</figcaption></figure>
+<div><small>Reading a hybrid</small><h3>Two forces, one heart</h3><p>Look just above Sola’s dials, then at the shoulder of the clip. Both show the same two cuts. Look for Sola’s leaf-shaped breast between the tall wings. The shoulder teeth repeat that pairing inside the socket.</p><a class="quiet" href="Workshop.html?model=9&amp;part=10">See the fitted heart ↗</a></div></div>
+<div class="matchbox"><div><small>Try a pairing</small><h3>Checking a fit</h3><p>Every required force has to match. Common parts fit everyone. A graft can supply one missing force to one top socket. Side tools need a matching force and a free rail.</p><p class="muted">Once each, use a regular fit to borrow a force from a new recruit. Try Orun with Second Heart to see who can help.</p></div>
+<div><label for="beast">Creature</label><select id="beast"></select><label for="organ">Upgrade</label><select id="organ"></select><div id="branchResult" aria-live="polite"></div><a id="seePair" class="quiet" href="Workshop.html?model=9&amp;part=10">Inspect this pairing in 3D ↗</a></div></div>
+</section>

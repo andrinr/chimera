@@ -1,0 +1,16 @@
+.sheetPage{margin:0;background:#edf5fa;color:#112f4a;font:16px/1.5 system-ui}.sheetPage main{margin:auto;max-width:780px;padding:22px clamp(18px,4vw,42px);background:white}
+.sheetPage button{float:right;color:white;background:#15578e;border:0;font-weight:650;padding:10px 15px;cursor:pointer;margin-bottom:10px}
+.ref{font:15px/1.5 system-ui;color:#183750;clear:both}
+.ref .refTitle{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-bottom:10px;border-bottom:2px solid #193753}
+.ref .refTitle h2{font:700 24px/1.2 ui-monospace,Menlo,monospace;margin:0;letter-spacing:-.05em}
+.ref .refTitle b{font:600 13px ui-monospace,Menlo,monospace;color:#126f68}
+.ref h3{margin:0 0 6px;font:700 16px/1.25 ui-monospace,Menlo,monospace;color:#135789;letter-spacing:-.03em}
+.ref p{margin:6px 0;max-width:none}.ref>.refTitle+p{margin:13px 0;font-size:16px}
+.refSteps{display:grid;grid-template-columns:1fr 1fr;gap:15px 30px;margin:18px 0}
+.refMoves{margin:10px 0 16px;list-style:none;padding:0}
+.refMoves li{display:grid;grid-template-columns:22px 110px 1fr;gap:9px;margin:0;align-items:center;border-bottom:1px solid #bdd2e2;padding:8px 0}
+.refMoves svg{fill:none;stroke:#14598b;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.8;width:21px}
+.refEnd{border-top:1px solid #bdd2e2;padding-top:10px}
+@media screen and (max-width:640px){.refSteps{grid-template-columns:1fr}.refMoves li{grid-template-columns:22px 1fr;gap:4px 10px}.refMoves li span{grid-column:2}.ref .refTitle h2{font-size:21px}}
+@page{size:A4;margin:13mm}
+@media print{.sheetPage main{padding:0;max-width:none}.sheetPage{background:white}.sheetPage button{display:none}.ref{font-size:10pt;line-height:1.36}.ref h3{font-size:11pt}.ref>.refTitle+p{font-size:11pt}.refMoves li{padding:5px 0}.refSteps{gap:10px 20px}}

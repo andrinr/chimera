@@ -1,0 +1,42 @@
+{
+  "side": 74.97,
+  "trigger": 45.18,
+  "total": 16384,
+  "live": 14662,
+  "eligible": 7943,
+  "wins": 2236,
+  "comeback": 28.15,
+  "switch": 39.86,
+  "median": 8,
+  "p90": 12,
+  "draws": 40,
+  "unfinished": 32,
+  "north": 7984,
+  "south": 8328,
+  "grafts": 14052,
+  "both": 5339,
+  "graftCount": 19391,
+  "reserves": 4991,
+  "strike": 10803,
+  "seal": 5549,
+  "gaps": [
+    [
+      0,
+      2,
+      6719,
+      53.03
+    ],
+    [
+      3,
+      5,
+      5198,
+      34.92
+    ],
+    [
+      6,
+      15,
+      2745,
+      17.01
+    ]
+  ]
+}

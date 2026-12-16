@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimera · Playtest notebook</title>
+<style>
+:root{--ink:#142e48;--navy:#113455;--blue:#15578e;--line:#b2cada;--green:#00695f;--mono:ui-monospace,Menlo,Consolas,monospace}*{box-sizing:border-box}
+body{margin:0;color:var(--ink);font:16px/1.55 system-ui,sans-serif;background:linear-gradient(#346ba010 1px,transparent 1px),linear-gradient(90deg,#346ba010 1px,transparent 1px),#f3f8fb;background-size:24px 24px}
+main,nav{width:min(920px,92%);margin:auto}header{background:var(--navy);color:white}nav,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}nav{min-height:62px;justify-content:space-between}nav b{font:700 17px var(--mono);letter-spacing:2px}nav a{color:#9ee9db}
+main{padding:38px 0 80px}a{color:var(--blue);font-weight:650;text-underline-offset:3px}h1,h2,h3,summary{font:700 22px/1.22 var(--mono);letter-spacing:-.035em;margin:6px 0 14px}h1{font-size:clamp(32px,6vw,54px)}h3{font-size:18px;margin-top:20px}
+p{margin:6px 0 16px;max-width:78ch}small{color:var(--blue);font:700 12px var(--mono);letter-spacing:1px;text-transform:uppercase}
+section,details{background:white;border:1px solid var(--line);padding:clamp(16px,3.5vw,30px);margin:20px 0}details details{background:#f4f9fc;padding:15px;margin:12px 0}
+summary{cursor:pointer;margin:0;font-size:18px}summary+*{margin-top:18px}details[open]>summary{margin-bottom:15px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fields{grid-template-columns:repeat(3,minmax(0,1fr))}label{font-weight:600;display:block}
+input,select,textarea,button,.action{font:inherit;border:1px solid #83a4be;color:inherit;border-radius:3px;background:white;padding:9px 11px}input,select,textarea{display:block;width:100%;margin-top:6px;font-weight:400}
+textarea{resize:vertical;min-height:75px;line-height:1.4}button,.action{font-weight:650;cursor:pointer;color:var(--blue);text-decoration:none;font-size:14px}
+.primary{background:var(--green);color:white;border-color:var(--green)}
+:focus-visible{outline:3px solid #e49e43;outline-offset:3px}button:hover,.action:hover{background:#e1eef8;color:var(--ink)}
+.question{display:block;margin:18px 0}.question span{color:var(--green);font:700 14px var(--mono);margin-right:8px}
+p.note,li,td,th{font-size:14px}p.note{color:#405d72}.hint{background:#e6f5f2;padding:14px 16px;border-left:4px solid #147d74}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid var(--line);text-align:right;padding:9px 8px;white-space:nowrap}th{background:#edf5fa}td:first-child,th:first-child{text-align:left;white-space:normal}li{margin:9px 0}
+#status{font-size:14px;color:var(--green)}fieldset{border:0;padding:0;margin:12px 0}legend{font-weight:600}
+@media(max-width:620px){.grid{grid-template-columns:1fr}.fields{grid-template-columns:1fr 1fr}nav b{font-size:14px}nav a{font-size:14px}main{padding-top:24px}}
+@media print{header,button,.row,.private,#status{display:none!important}body{background:white;font-size:10pt}main{width:100%;padding:0}section{padding:10px;margin:10px 0}h1{font-size:22pt}.question,.grid{break-inside:avoid}textarea{border:0;border-bottom:1px solid #979797;resize:none;min-height:44px}h2{font-size:15pt}}
+</style></head><body>
+<header><nav><b>⬡ CHIMERA</b><a href="index.html#lab" target="_blank">Open the game guide ↗</a></nav></header>
+<main><small>Field notes &nbsp; / &nbsp; 0.20</small>
+<h1>How did the game feel?</h1>
+<p>Play one game, then take five minutes to answer independently. If you have time, swap sides on the same board. Try to describe what happened before suggesting a rule change.</p>
+<form id="notes">
+<section><small>01 &nbsp; / &nbsp; Session</small><h2>What did you play?</h2>
+<div class="grid fields">
+<label>Format<select id="format" name="Format"><option>Mini</option><option>Medium</option></select></label>
+<label>Board number<input id="board" name="Board" type="number" min="0" placeholder="Optional"></label>
+<label>Seat<select name="Seat"><option value="">Choose…</option><option>North</option><option>South</option><option>Observer</option></select></label>
+<label>Match<select name="Match"><option value="">Choose…</option><option>Tabletop</option><option>Browser vs CPU</option><option>Replay takeover</option><option>Watched a replay</option></select></label>
+<label>Experience<select name="Experience"><option value="">Choose…</option><option>First game</option><option>2–5 games</option><option>6+ games</option></select></label>
+<label>Result<select name="Result"><option value="">Choose…</option><option>Won</option><option>Lost</option><option>Drew</option><option>Stopped early</option><option>Observed</option></select></label>
+<label>Last round<input min="1" type="number" name="Last round"></label>
+<label>Minutes played<input min="0" type="number" name="Minutes played"></label>
+<label>Opponent or style<input name="Opponent style" placeholder="Optional"></label>
+</div>
+<div class="row" style="margin-top:18px"><a target="_blank" class="action primary" id="start" href="replay.html?format=mini&amp;play=1">Play this format ↗</a><button type="button" id="print">Print questionnaire</button></div>
+</section>
+<section><small>02 &nbsp; / &nbsp; First impressions</small><h2>Tell us about a moment</h2>
+<div id="core"></div>
+<div class="grid">
+<label>Overall enjoyment<select name="Enjoyment"><option value="">Choose…</option><option>1 · Very low</option><option>2 · Low</option><option>3 · Mixed</option><option>4 · High</option><option>5 · Very high</option></select></label>
+<label>Decision difficulty<select name="Decision difficulty"><option value="">Choose…</option><option>Much too easy</option><option>A little easy</option><option>About right</option><option>A little hard</option><option>Overwhelming</option></select></label>
+<label>Game length<select name="Pacing"><option value="">Choose…</option><option>Too short</option><option>About right</option><option>Too long</option></select></label>
+<label>Play again?<select name="Play again"><option value="">Choose…</option><option>Definitely not</option><option>Probably not</option><option>Unsure</option><option>Probably</option><option>Definitely</option></select></label>
+</div></section>
+<details id="follow"><summary>03 &nbsp; / &nbsp; Follow-up questions</summary><p>Pick two or three that apply. Skip anything you didn’t encounter.</p><div id="topics"></div></details>
+<section><h2>Keep your feedback</h2>
+<p class="note">No names needed. Nothing is sent or stored automatically. Save your answers before closing this page. Use a fresh copy for the next player.</p>
+<div class="row"><button class="primary" type="button" id="download">Download answers</button><button type="button" id="copy">Copy answers</button><span role="status" id="status"></span></div>
+<textarea id="manual" hidden readonly aria-label="Feedback for manual copying"></textarea>
+</section></form>
+<details class="private"><summary>Two positions to try after answering</summary>
+<p>Both puzzles start with South to act. Decide on your move before opening the comparisons. Taking over uses the built-in bot for future replies, so it may play a different line.</p>
+<h3>Mini · 2132 · Round 3</h3>
+<p>North has one Nexus health left. Yarrow is injured on the center seal. Which creature should act first, and which one do you want available at dusk?</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=8&amp;at=13&amp;seat=south">Take over South ↗</a></div>
+<details><summary>Compare the alternatives</summary>
+<p>Moving Sola immediately led to a 1–0 loss. Waiting with Yarrow or healing her in place kept Sola available to retake the seal after Yarrow fell. Both won 2–0. Only 3 of 47 legal actions won with these replies. Waiting and healing led to the same finish, so order mattered more than the heal here.</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=8&amp;at=13">Move Sola ↗</a><a target="_blank" class="action" href="replay.html?agent=9&amp;at=13">Wait with Yarrow ↗</a><a target="_blank" class="action" href="replay.html?agent=10&amp;at=13">Heal Yarrow ↗</a></div></details>
+<h3>Medium · 14349 · Round 6</h3>
+<p>North has three health, South has two. Tessel is in range to strike. Which reply could end the game before dusk? What would you do with Burr and Scree?</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=12&amp;at=40&amp;seat=south">Take over South ↗</a></div>
+<details><summary>Compare the alternatives</summary>
+<p>Striking first let Kite end the game for North. Blocking H4 with Burr first bought South time. In that line attacking Keel led to a simultaneous draw. Pulling Kite off the center seal let South win with one health.</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=17&amp;at=40">Strike first ↗</a><a target="_blank" class="action" href="replay.html?agent=18&amp;at=40">Battle Keel ↗</a><a target="_blank" class="action" href="replay.html?agent=12&amp;at=40">Pull Kite ↗</a></div></details>
+<p class="note">Selected examples, outside the tournament averages. Flint played the earlier Ridge strategy in Mini. The Medium line was chosen by Ridge against the earlier River strategy.</p>
+</details>
+<details class="private" id="report"><summary>Facilitator notes and results · open after play</summary>
+
+<h3>0.20 · Checks before a human playtest</h3>
+<p>With the same seats, boards and strategies, 12 of 6,144 final Nexus scores changed from 0.18. The winner switched in 2 games, both Medium. None remained unfinished. These games test rule changes. The older studies below give context.</p>
+<p>Ask the player to point to their pieces and the available pickups without help. Then let them try <a href="index.html?format=medium&amp;board=0#pairs">a combination</a> and ask where they saw a chance to interrupt it.</p>
+<h3>What to watch</h3>
+<p>Give each player the same rules. Let them make their first choice without hints. Record the round when they first predict a winner and any rule lookup, unintended action or long pause. After the game, collect separate answers before discussing the results. Swap seats on the same layout. A new game can draft different pieces.</p>
+<p class="hint"><b>Test the timing of Medium’s fifth draft.</b> 413 of 3,072 games ended before it. Reserves appeared in 65 games. Ask whether the last recruit had a meaningful turn and when players felt they had run out of replies. In Mini, watch whether North’s opening feels easier after swapping seats.</p>
+<h3>0.18 · What changed with player reactions?</h3>
+<p>River, Ridge and Flint wrote separate policies for responding to hits, moving allies and spending sparks. We repeated the original boards, seats, random seeds, draft methods and activation policies. The rematch also corrected the Mirror Scales and Sola issues below. Results include those two fixes. Win rates alone cannot tell us whether people prefer the new controls.</p>
+<div class="scroll"><table><thead><tr><th>Paired games</th><th>Mini</th><th>Medium</th></tr></thead><tbody><tr><td>Games</td><td>3,072</td><td>3,072</td></tr><tr><td>Changed at least one reaction</td><td>512</td><td>707</td></tr><tr><td>Different result, including draws</td><td>70</td><td>106</td></tr><tr><td>Opposite winner</td><td>59</td><td>88</td></tr><tr><td>Late reversal before</td><td>806</td><td>732</td></tr><tr><td>Late reversal after</td><td>803</td><td>731</td></tr><tr><td>Ended before last draft after</td><td>0</td><td>418</td></tr><tr><td>Used reserves after</td><td>342</td><td>65</td></tr></tbody></table></div>
+<p>Across both sizes, a different reaction was chosen in 1,219 games. The winning side reversed in 147 games. Late changes of lead stayed about as common. Medium still often ends too soon for a reserve. Watch whether players can explain a sacrifice and its cost before they commit.</p>
+<h3>Do optional reactions matter on their own?</h3>
+<p>We ran another 6,144 games with the same corrected rules. This time both sides accepted the suggested reactions. Comparing those games with the agents choosing reactions, 69 Mini and 105 Medium results changed. The winner switched sides in 145 of those games. Late reversals occurred in 1,536 games with defaults and 1,534 with choices. The clearest benefit is control over individual decisions. The overall frequency of late reversals barely moved.</p>
+<h3>Three decisions from the agents</h3>
+<p>These examples are selected branches. Step through each saved line to see the recorded replies. If you take control, the computer may choose a different continuation.</p>
+<p><b>River · Mini 4084.</b> Sola returned at dusk in both lines. Using Second Heart gave Cairn another possible target. The tested opponent attacked Sola and River won 1–0. Declining led to a direct hit and a 0–2 defeat. The strike was legal in both lines.</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=22&amp;at=14">Spend Second Heart ↗</a><a target="_blank" class="action" href="replay.html?agent=23&amp;at=14">Let Sola fall ↗</a></div>
+<p><b>Flint · Medium 2132.</b> Kite took the center seal and fell to Tessel. Staying put or landing on C3 instead turned the loss into a 1–0 win in these replies.</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=19&amp;at=40">Take center ↗</a><a target="_blank" class="action" href="replay.html?agent=20&amp;at=40">Land on C3 ↗</a><a target="_blank" class="action" href="replay.html?agent=21&amp;at=40">Stay put ↗</a><a class="action" target="_blank" href="replay.html?agent=19&amp;at=40&amp;seat=north&amp;try=1">Choose Kite’s step ↗</a></div>
+<p><b>Ridge · Medium 14349.</b> In a deliberately altered final round, sacrificing Fangs let Scree pull Kite off center and win. When Scree fell, Kite’s free step decided between a draw and a win for South.</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=24&amp;at=41">Sacrifice Fangs ↗</a><a target="_blank" class="action" href="replay.html?agent=25&amp;at=41">Fall and glide ↗</a><a target="_blank" class="action" href="replay.html?agent=26&amp;at=41">Fall and stay ↗</a></div>
+<h3>Original 0.17 baseline · Three strategies, two seats</h3>
+<p>River prioritized control and healing. Ridge protected scoring positions and checked retaliation. Flint pushed for fast Nexus damage. Three agents wrote these policies. The engine ran 6,144 games and checked 130,255 activations. It recorded 48,530 in Mini and 81,725 in Medium.</p>
+<div class="scroll"><table><thead><tr><th>Setup</th><th>River</th><th>Ridge</th><th>Flint</th><th>North</th></tr></thead><tbody><tr><td>Mini · Fixed</td><td>45.9%</td><td>52.4%</td><td>51.6%</td><td>52.3%</td></tr><tr><td>Mini · Automatic</td><td>49.9%</td><td>51.5%</td><td>48.7%</td><td>55.5%</td></tr><tr><td>Medium · Fixed</td><td>41.9%</td><td>54.2%</td><td>53.9%</td><td>47.2%</td></tr><tr><td>Medium · Automatic</td><td>44.1%</td><td>55.1%</td><td>50.8%</td><td>51.4%</td></tr></tbody></table></div>
+<p class="note">Score counts a win as one and a draw as half. Each agent played 1,024 games per row. North is the seat score across all 1,536 games in that row. The agents selected activations. They did not make the tournament drafts.</p>
+<div class="scroll"><table><thead><tr><th>First strategy’s score</th><th>Mini</th><th>Medium</th></tr></thead><tbody><tr><td>River vs Ridge</td><td>46.7%</td><td>41.8%</td></tr><tr><td>Ridge vs Flint</td><td>50.6%</td><td>51.1%</td></tr><tr><td>Flint vs River</td><td>50.9%</td><td>55.8%</td></tr></tbody></table></div>
+<p>Ridge and Flint finished close head-to-head. River scored lower against both in Medium. North’s Medium score changed direction with the draft method. These are reasons to test more strategies and human seat swaps before changing stats.</p>
+<h3>How the game ended and which actions came up</h3>
+<div class="scroll"><table><thead><tr><th>Share of games</th><th>Mini</th><th>Medium</th></tr></thead><tbody><tr><td>Games per format</td><td>3,072</td><td>3,072</td></tr><tr><td>Median rounds</td><td>4</td><td>5</td></tr><tr><td>Won by direct strike</td><td>46.2%</td><td>62.8%</td></tr><tr><td>Won at dusk</td><td>49.9%</td><td>35.5%</td></tr><tr><td>Draw</td><td>3.9%</td><td>1.7%</td></tr><tr><td>Ended before final draft</td><td>0.0%</td><td>13.4%</td></tr><tr><td>Late lead reversal</td><td>26.2%</td><td>23.8%</td></tr><tr><td>Winner trailed at a round end</td><td>26.0%</td><td>39.7%</td></tr><tr><td>Battle</td><td>96.7%</td><td>97.8%</td></tr><tr><td>Upgrade sacrificed to survive</td><td>78.8%</td><td>81.4%</td></tr><tr><td>Part salvaged</td><td>16.0%</td><td>18.9%</td></tr><tr><td>Reserve deployed</td><td>11.4%</td><td>2.1%</td></tr><tr><td>Water landing</td><td>23.6%</td><td>46.9%</td></tr><tr><td>Mountain landing</td><td>38.3%</td><td>62.4%</td></tr><tr><td>Spark collected</td><td>44.0%</td><td>49.1%</td></tr><tr><td>Spring used</td><td>46.0%</td><td>49.4%</td></tr><tr><td>Side tool fitted</td><td>87.8%</td><td>92.1%</td></tr><tr><td>Side tool triggered</td><td>41.7%</td><td>66.1%</td></tr><tr><td>Yarrow used her Act when fielded</td><td>48.8%</td><td>49.9%</td></tr><tr><td>Iri used her Act when fielded</td><td>—</td><td>63.8%</td></tr></tbody></table></div>
+<p class="note">Except for outcome categories, rows overlap. Water and mountain count active movers finishing on those tiles. Side tools count recorded uses even when the trigger is automatic. A late reversal is a change of leader at a round end or decisive strike from the final draft round onward, ignoring ties. Both support rows use games with that creature fielded as their denominator.</p>
+<p>Automatic drafts produced a graft in 45.0% of Mini and 76.9% of Medium matches. The fixed draft has no graft step. Check whether using a sleeve feels as attractive to human players.</p>
+<details><summary>Method and limitations</summary>
+<p>Each size used 256 distinct sampled boards, three pairings, both seats and two draft methods. Fixed drafts assigned the same random creatures, preferred entry hexes and compatible parts when possible for every matchup on the board. They auto-fit on the new recruit. Blocked entries can change placement. The automatic runs used the normal browser bot drafts with matching initial seeds and four rotating styles. Later drafts can diverge with play.</p>
+<p>Checks covered initiative, readiness, board occupancy, legal mounts, inventory uniqueness, spark limits, seal counts, dusk damage, reserves and direct hits. Every creature and upgrade in each size appeared. Every side tool triggered. All games finished by the observation cutoff of 64 rounds. There is no player time limit. Reused boards make these results related. The policies see immediate consequences and rely on automatic reactions. This does not measure human enjoyment or prove balance.</p></details>
+<h3>Archived 0.17 issues and 0.18 fixes</h3>
+<p>These recordings preserve the old behavior. Live play now limits Mirror Scales to enemy actions, returns Sola spent, displays the Burrow cost and offers legal follow-up steps.</p>
+<ol><li><b>Friendly swap.</b> In Medium 117023, North’s Kite tried to swap with its own Keel. Mirror Scales canceled it and took one of South’s sparks. The text only permits canceling an enemy action. This happened once. Restrict cancellation to opposing targets.</li>
+<li><b>Sola’s return.</b> Sola appeared ready at dusk in 1,272 games despite the spent return rule. No extra activation occurs before refresh. The marker still gives the wrong cue.</li>
+<li><b>Burrow Plate.</b> In Medium 14349, Tessel moved from H4 to C5, spending a spark after a normal move. The interface recorded a plain move. Show the cost before confirmation and clarify whether normal terrain restrictions apply.</li>
+<li><b>Optional moves.</b> Kite’s follow-up step and Cairn’s ally shift were automated in the previous browser version and covered fewer choices than the printed wording. Ask what players would have chosen manually.</li></ol>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=15&amp;at=31">Friendly swap ↗</a><a target="_blank" class="action" href="replay.html?agent=13&amp;at=16">Sola returns ↗</a><a target="_blank" class="action" href="replay.html?agent=12&amp;at=16">Burrow cost ↗</a></div>
+<h3>Games for discussion</h3>
+<p>River’s Mini game used an opening chosen to include Yarrow. Ridge’s Medium game includes notes on its individual choices. These two games used earlier opponent policies and are outside the tournament. The other two examples were selected from the tournament.</p>
+<div class="row"><a target="_blank" class="action" href="replay.html?agent=11&amp;at=0">River · Mini 4084 ↗</a><a target="_blank" class="action" href="replay.html?agent=12&amp;at=0">Ridge · Medium 14349 ↗</a><a target="_blank" class="action" href="replay.html?agent=14&amp;at=0">Late reversal ↗</a><a target="_blank" class="action" href="replay.html?agent=16&amp;at=0">Early finish ↗</a></div>
+
+</details>
+</main>
+<script>
+const by=id=>document.getElementById(id),form=by('notes');
+const prompts=[
+ 'What moment do you remember most? How did it feel?',
+ 'Which decision took the most thought? What were your alternatives?',
+ 'When, if ever, did you feel you knew who would win? What happened next?',
+ 'Which symbol or rule, if any, made you stop? What did you think it meant?',
+ 'If you played again, what would you try differently? What would you keep or change about the game?'
+];
+const topics=[
+ 'When the creatures crowded together, how could you tell who owned each one? What did the gold pieces mean to you?',
+ 'Which ability could you work out from its printed marks? What did you still need to look up?',
+ 'Which two pieces did you plan to use together? When could your opponent first see it coming, and what could they do?',
+ 'How did the draft affect your plan? Was there a pick you felt unable to pass up?',
+ 'When did you attach an upgrade or save it? What made a top socket, side tool or graft worth using?',
+ 'How did terrain, sparks or springs affect your route? Which tiles did you ignore?',
+ 'What did you expect a Nexus strike to do? How did the seals affect your choice?',
+ 'How did the creatures on your team change one another’s usefulness? If you had Iri or Yarrow, when did you use their ability or leave it unused?',
+ 'After losing a creature, what options did you see for getting back into the game? Did salvage or a reserve matter?',
+ 'Could you tell whose turn it was, which creatures were ready and what would cost a spark? Give an example.',
+ 'Before confirming a move, what did you expect to spend, keep or lose? Did the result match the preview?',
+ 'On the table, which dial, connector, tile or marker was awkward to use or hard to read? What worked well?',
+ 'If you swapped sides or tried both sizes, which experience did you prefer, and why?'
+];
+for(const [id,texts] of [['core',prompts],['topics',topics]])texts.forEach((q,i)=>{
+ const label=document.createElement('label');label.className='question';label.innerHTML='<span>'+String(i+1).padStart(2,'0')+'</span>'+q;
+ const area=document.createElement('textarea');area.name=q;area.rows=2;label.append(area);by(id).append(label)
+});
+const params=new URLSearchParams(location.search);
+if(params.get('format')==='medium')by('format').value='Medium';
+if(/^\d+$/.test(params.get('board')||''))by('board').value=params.get('board');
+function update(){
+ const s=by('format').value.toLowerCase(),b=by('board')
+ b.max=s==='mini'?4199:120847
+ const link=by('start');link.href='replay.html?play=1&format='+s+(b.value?'&board='+b.value:'')
+ link.textContent='Play '+by('format').value+(b.value?' · '+b.value:'')+' ↗'
+}
+by('start').onclick=e=>{if(!by('board').reportValidity())e.preventDefault()}
+by('board').oninput=by('format').onchange=update;update()
+form.onsubmit=e=>e.preventDefault();
+const text=()=>['CHIMERA 0.20 · Playtest',...Array.from(new FormData(form)).filter(([,v])=>v.trim()).map(([k,v])=>k+'\n'+v.trim())].join('\n\n');
+by('copy').onclick=async()=>{
+ try{await navigator.clipboard.writeText(text());by('status').textContent='Answers copied.'}
+ catch{by('manual').hidden=false;by('manual').value=text();by('manual').select();by('status').textContent='Copy the selected text below.'}
+}
+by('download').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text()],{type:'text/plain;charset=utf-8'}));
+ a.download='Chimera-'+by('format').value+'-'+(by('board').value||'session')+'-feedback.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)
+}
+by('print').onclick=()=>{const was=by('follow').open;by('follow').open=true;window.print();by('follow').open=was};
+if(location.protocol==='file:'&&!location.pathname.endsWith('/dist/Playtest.html')){
+  const base=document.createElement('base');base.href='http://127.0.0.1:8396/';document.head.prepend(base);update()
+}
+if(location.hash==='#report'){by('report').open=true;by('report').scrollIntoView()}
+</script></body></html>

@@ -1,0 +1,44 @@
+{
+  "mini-relay": {
+    "try": {
+      "at": 5,
+      "seat": "north"
+    }
+  },
+  "mini-bell": {
+    "defend": {
+      "at": 13,
+      "seat": "south"
+    },
+    "try": {
+      "at": 14,
+      "seat": "north"
+    }
+  },
+  "medium-relay": {
+    "try": {
+      "at": 5,
+      "seat": "north"
+    }
+  },
+  "medium-bell": {
+    "defend": {
+      "at": 13,
+      "seat": "south"
+    },
+    "try": {
+      "at": 14,
+      "seat": "north"
+    }
+  },
+  "medium-repeat": {
+    "try": {
+      "at": 7,
+      "seat": "north"
+    },
+    "lock": {
+      "at": 9,
+      "seat": "north"
+    }
+  }
+}

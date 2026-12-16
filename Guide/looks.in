@@ -1,0 +1,10 @@
+<div class="lookbar wrap" id="looks">
+<div role="group" aria-label="Guide layout"><small>Layout</small><button data-layout="atlas">Fieldbook</button><button data-layout="dusk">Dusk</button><button data-layout="plan">Blueprint</button></div>
+<div role="group" aria-label="Render style"><small>Render</small><button data-render="sun">Daylight</button><button data-render="night">Studio</button><button data-render="clay">Porcelain</button></div>
+</div>
+<section id="cover"><div class="wrap coverGrid">
+<div class="coverCopy"><small>Three Seals &nbsp; / &nbsp; Two players</small><h1>Chimera</h1><p>Guide your creatures across the Rill. Hold the seals to wear down the opposing Nexus, or open a path to strike it directly.</p>
+<div class="buttons"><a class="btn" href="Mini.html">Mini rules ↗</a><a class="quiet" href="#formats">Choose a set ↓</a></div></div>
+<figure><img id="coverArt" width="1240" height="880" src="art/sun-valley.png" alt="Yarrow, Tarn and Kite on linked terrain"><figcaption>13 &nbsp; Yarrow &nbsp; / &nbsp; 16 &nbsp; Tarn &nbsp; / &nbsp; 14 &nbsp; Kite</figcaption></figure>
+<div class="quickIndex"><small>Reference</small><a href="#jigsaw">01 &nbsp; Joining tiles</a><a href="#bodies">02 &nbsp; Creatures</a><a href="#catalog">03 &nbsp; Abilities</a><a href="#printing">04 &nbsp; Print jobs</a><a href="#pack">05 &nbsp; Packing</a><a href="#lab">06 &nbsp; Simulations</a></div>
+</div></section>

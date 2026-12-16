@@ -1,0 +1,13 @@
+47 options 3 South wins 0 draw or open
+Mini 2132 · Move Sola 20 [ 1, 0 ]
+Mini 2132 · Wait with Yarrow 19 [ 0, 2 ]
+Mini 2132 · Heal Yarrow 19 [ 0, 2 ]
+River · Mini 4084 30 [ 1, 0 ]
+Ridge · Medium 14349 48 [ 0, 1 ]
+mini 3238 · Flint vs River 24 [ 4, -1 ]
+mini 3755 · River vs Ridge 39 [ 0, 1 ]
+medium 117023 · River vs Flint 38 [ 6, 0 ]
+medium 61250 · Flint vs River 21 [ 10, 0 ]
+Medium 14349 · Strike first 43 [ 1, 0 ]
+Medium 14349 · Battle Keel 48 [ 0, 0 ]
+349 takeover checkpoints verified

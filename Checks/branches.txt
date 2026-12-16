@@ -1,0 +1,10 @@
+Kite · Center seal [ -1, 2 ]
+Kite · Land on C3 [ 1, 0 ]
+Kite · Stay put [ 1, 0 ]
+Sola · Spend Second Heart [ 1, 0 ]
+Sola · Let Sola fall [ 0, 2 ]
+Scree · Sacrifice Fangs [ 0, 1 ]
+Scree · Fall and glide [ 0, 0 ]
+Scree · Fall and stay [ 0, 1 ]
+Replayed every position in eight new lines 349
+Preview rollback, sacrifice, Burrow cost, friendly Mirror and Sola spent verified

@@ -1,0 +1,9 @@
+16 plates
+Copper Detail 2.03
+Copper Field 25.41
+Gold Field 3.8
+Teal Detail 2.03
+Teal Field 25.41
+White Case 167.03
+White Detail 51.79
+White Field 41.63

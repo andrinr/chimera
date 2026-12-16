@@ -1,0 +1,5 @@
+mini relay { try: { at: 5, seat: 'north' } } 6 scripted events, 32 frames reproduced
+mini bell { defend: { at: 13, seat: 'south' }, try: { at: 14, seat: 'north' } } 15 scripted events, 25 frames reproduced
+medium relay { try: { at: 5, seat: 'north' } } 6 scripted events, 25 frames reproduced
+medium bell { defend: { at: 13, seat: 'south' }, try: { at: 14, seat: 'north' } } 15 scripted events, 33 frames reproduced
+medium repeat { try: { at: 7, seat: 'north' }, lock: { at: 9, seat: 'north' } } 11 scripted events, 50 frames reproduced

@@ -1,0 +1,3 @@
+8 paired replays, 309 takeover positions regenerated exactly
+mini 512 sampled positions, 88424 completed continuations
+medium 491 sampled positions, 173048 completed continuations

@@ -1,0 +1,786 @@
+{
+  "medium": {
+    "N": 1024,
+    "Ridge": {
+      "interval": [
+        51.76,
+        55.51
+      ],
+      "mean": 53.64,
+      "n": 2048,
+      "sum": 1098.5
+    },
+    "River": {
+      "interval": [
+        44.49,
+        48.24
+      ],
+      "mean": 46.36,
+      "n": 2048,
+      "sum": 949.5
+    },
+    "bothSeats": {
+      "interval": [
+        35.46,
+        41.54
+      ],
+      "mean": 38.5,
+      "n": 987,
+      "sum": 380.0
+    },
+    "cpu": {
+      "interval": [
+        74.41,
+        77.2
+      ],
+      "mean": 75.81,
+      "n": 4096,
+      "sum": 3105.0
+    },
+    "cpuRidge": {
+      "interval": [
+        76.28,
+        79.63
+      ],
+      "mean": 77.95,
+      "n": 2048,
+      "sum": 1596.5
+    },
+    "cpuRiver": {
+      "interval": [
+        71.89,
+        75.42
+      ],
+      "mean": 73.66,
+      "n": 2048,
+      "sum": 1508.5
+    },
+    "draw": {
+      "interval": [
+        1.23,
+        2.38
+      ],
+      "mean": 1.81,
+      "n": 2048,
+      "sum": 37.0
+    },
+    "lateBase": {
+      "interval": [
+        52.88,
+        53.83
+      ],
+      "mean": 53.35,
+      "n": 3398,
+      "sum": 1813.0
+    },
+    "lateBetter": {
+      "interval": [
+        3.57,
+        4.97
+      ],
+      "mean": 4.27,
+      "n": 3398,
+      "sum": 145.0
+    },
+    "lateChange": {
+      "interval": [
+        18.85,
+        21.93
+      ],
+      "mean": 20.39,
+      "n": 3398,
+      "sum": 693.0
+    },
+    "lateCount": {
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "mean": 1.0,
+      "n": 3398,
+      "sum": 3398.0
+    },
+    "lateEligible": {
+      "interval": [
+        81.3,
+        84.62
+      ],
+      "mean": 82.96,
+      "n": 4096,
+      "sum": 3398.0
+    },
+    "lateFlip": {
+      "interval": [
+        23.86,
+        27.9
+      ],
+      "mean": 25.88,
+      "n": 2048,
+      "sum": 530.0
+    },
+    "lateLoss": {
+      "interval": [
+        10.07,
+        12.41
+      ],
+      "mean": 11.24,
+      "n": 3398,
+      "sum": 382.0
+    },
+    "lateReverse": {
+      "interval": [
+        16.09,
+        18.93
+      ],
+      "mean": 17.51,
+      "n": 3398,
+      "sum": 595.0
+    },
+    "lateRidgeLoss": {
+      "interval": [
+        9.85,
+        13.6
+      ],
+      "mean": 11.73,
+      "n": 1697,
+      "sum": 199.0
+    },
+    "lateRiverLoss": {
+      "interval": [
+        8.76,
+        12.76
+      ],
+      "mean": 10.76,
+      "n": 1701,
+      "sum": 183.0
+    },
+    "lateScore": {
+      "interval": [
+        40.88,
+        43.35
+      ],
+      "mean": 42.11,
+      "n": 3398,
+      "sum": 1431.0
+    },
+    "lateWorse": {
+      "interval": [
+        14.91,
+        17.34
+      ],
+      "mean": 16.13,
+      "n": 3398,
+      "sum": 548.0
+    },
+    "length": {
+      "interval": [
+        5.66,
+        5.78
+      ],
+      "mean": 5.72,
+      "n": 2048,
+      "sum": 11714.0
+    },
+    "noiseBase": {
+      "interval": [
+        50.0,
+        50.0
+      ],
+      "mean": 50.0,
+      "n": 4096,
+      "sum": 2048.0
+    },
+    "noiseBetter": {
+      "interval": [
+        4.11,
+        5.46
+      ],
+      "mean": 4.79,
+      "n": 4096,
+      "sum": 196.0
+    },
+    "noiseChange": {
+      "interval": [
+        38.74,
+        41.34
+      ],
+      "mean": 40.04,
+      "n": 4096,
+      "sum": 1640.0
+    },
+    "noiseCount": {
+      "interval": [
+        3.4,
+        3.55
+      ],
+      "mean": 3.48,
+      "n": 4096,
+      "sum": 14238.0
+    },
+    "noiseLoss": {
+      "interval": [
+        28.39,
+        30.93
+      ],
+      "mean": 29.66,
+      "n": 4096,
+      "sum": 1215.0
+    },
+    "noiseReverse": {
+      "interval": [
+        35.79,
+        38.33
+      ],
+      "mean": 37.06,
+      "n": 4096,
+      "sum": 1518.0
+    },
+    "noiseRidgeLoss": {
+      "interval": [
+        28.89,
+        33.56
+      ],
+      "mean": 31.23,
+      "n": 2048,
+      "sum": 639.5
+    },
+    "noiseRiverLoss": {
+      "interval": [
+        25.91,
+        30.29
+      ],
+      "mean": 28.1,
+      "n": 2048,
+      "sum": 575.5
+    },
+    "noiseScore": {
+      "interval": [
+        19.07,
+        21.61
+      ],
+      "mean": 20.34,
+      "n": 4096,
+      "sum": 833.0
+    },
+    "noiseWorse": {
+      "interval": [
+        34.13,
+        36.37
+      ],
+      "mean": 35.25,
+      "n": 4096,
+      "sum": 1444.0
+    },
+    "north": {
+      "interval": [
+        46.72,
+        51.47
+      ],
+      "mean": 49.1,
+      "n": 2048,
+      "sum": 1005.5
+    },
+    "open": 0,
+    "runnerBase": {
+      "interval": [
+        52.88,
+        53.83
+      ],
+      "mean": 53.35,
+      "n": 3398,
+      "sum": 1813.0
+    },
+    "runnerBetter": {
+      "interval": [
+        3.96,
+        5.34
+      ],
+      "mean": 4.65,
+      "n": 3398,
+      "sum": 158.0
+    },
+    "runnerChange": {
+      "interval": [
+        9.88,
+        12.31
+      ],
+      "mean": 11.09,
+      "n": 3398,
+      "sum": 377.0
+    },
+    "runnerCount": {
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "mean": 1.0,
+      "n": 3398,
+      "sum": 3398.0
+    },
+    "runnerEligible": {
+      "interval": [
+        81.3,
+        84.62
+      ],
+      "mean": 82.96,
+      "n": 4096,
+      "sum": 3398.0
+    },
+    "runnerLoss": {
+      "interval": [
+        1.1,
+        2.7
+      ],
+      "mean": 1.9,
+      "n": 3398,
+      "sum": 64.5
+    },
+    "runnerReverse": {
+      "interval": [
+        7.6,
+        9.71
+      ],
+      "mean": 8.65,
+      "n": 3398,
+      "sum": 294.0
+    },
+    "runnerRidgeLoss": {
+      "interval": [
+        0.41,
+        3.19
+      ],
+      "mean": 1.8,
+      "n": 1697,
+      "sum": 30.5
+    },
+    "runnerRiverLoss": {
+      "interval": [
+        0.57,
+        3.43
+      ],
+      "mean": 2.0,
+      "n": 1701,
+      "sum": 34.0
+    },
+    "runnerScore": {
+      "interval": [
+        50.53,
+        52.38
+      ],
+      "mean": 51.46,
+      "n": 3398,
+      "sum": 1748.5
+    },
+    "runnerWorse": {
+      "interval": [
+        5.64,
+        7.25
+      ],
+      "mean": 6.44,
+      "n": 3398,
+      "sum": 219.0
+    },
+    "runs": 18432,
+    "winCPU": {
+      "interval": [
+        73.83,
+        76.66
+      ],
+      "mean": 75.24,
+      "n": 4096,
+      "sum": 3082.0
+    }
+  },
+  "mini": {
+    "N": 1024,
+    "Ridge": {
+      "interval": [
+        51.4,
+        54.65
+      ],
+      "mean": 53.03,
+      "n": 2048,
+      "sum": 1086.0
+    },
+    "River": {
+      "interval": [
+        45.35,
+        48.6
+      ],
+      "mean": 46.97,
+      "n": 2048,
+      "sum": 962.0
+    },
+    "bothSeats": {
+      "interval": [
+        25.97,
+        31.86
+      ],
+      "mean": 28.92,
+      "n": 913,
+      "sum": 264.0
+    },
+    "cpu": {
+      "interval": [
+        69.47,
+        72.4
+      ],
+      "mean": 70.94,
+      "n": 4096,
+      "sum": 2905.5
+    },
+    "cpuRidge": {
+      "interval": [
+        70.49,
+        73.94
+      ],
+      "mean": 72.22,
+      "n": 2048,
+      "sum": 1479.0
+    },
+    "cpuRiver": {
+      "interval": [
+        67.87,
+        71.44
+      ],
+      "mean": 69.65,
+      "n": 2048,
+      "sum": 1426.5
+    },
+    "draw": {
+      "interval": [
+        4.57,
+        6.56
+      ],
+      "mean": 5.57,
+      "n": 2048,
+      "sum": 114.0
+    },
+    "lateBase": {
+      "interval": [
+        50.51,
+        50.98
+      ],
+      "mean": 50.74,
+      "n": 4036,
+      "sum": 2048.0
+    },
+    "lateBetter": {
+      "interval": [
+        7.42,
+        9.13
+      ],
+      "mean": 8.28,
+      "n": 4036,
+      "sum": 334.0
+    },
+    "lateChange": {
+      "interval": [
+        30.74,
+        34.03
+      ],
+      "mean": 32.38,
+      "n": 4036,
+      "sum": 1307.0
+    },
+    "lateCount": {
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "mean": 1.0,
+      "n": 4036,
+      "sum": 4036.0
+    },
+    "lateEligible": {
+      "interval": [
+        98.07,
+        99.0
+      ],
+      "mean": 98.54,
+      "n": 4096,
+      "sum": 4036.0
+    },
+    "lateFlip": {
+      "interval": [
+        29.56,
+        34.21
+      ],
+      "mean": 31.88,
+      "n": 2048,
+      "sum": 653.0
+    },
+    "lateLoss": {
+      "interval": [
+        13.01,
+        15.43
+      ],
+      "mean": 14.22,
+      "n": 4036,
+      "sum": 574.0
+    },
+    "lateReverse": {
+      "interval": [
+        22.06,
+        24.97
+      ],
+      "mean": 23.51,
+      "n": 4036,
+      "sum": 949.0
+    },
+    "lateRidgeLoss": {
+      "interval": [
+        14.12,
+        18.24
+      ],
+      "mean": 16.18,
+      "n": 2018,
+      "sum": 326.5
+    },
+    "lateRiverLoss": {
+      "interval": [
+        10.25,
+        14.28
+      ],
+      "mean": 12.26,
+      "n": 2018,
+      "sum": 247.5
+    },
+    "lateScore": {
+      "interval": [
+        35.3,
+        37.75
+      ],
+      "mean": 36.52,
+      "n": 4036,
+      "sum": 1474.0
+    },
+    "lateWorse": {
+      "interval": [
+        22.85,
+        25.37
+      ],
+      "mean": 24.11,
+      "n": 4036,
+      "sum": 973.0
+    },
+    "length": {
+      "interval": [
+        4.62,
+        4.74
+      ],
+      "mean": 4.68,
+      "n": 2048,
+      "sum": 9581.0
+    },
+    "noiseBase": {
+      "interval": [
+        50.0,
+        50.0
+      ],
+      "mean": 50.0,
+      "n": 4096,
+      "sum": 2048.0
+    },
+    "noiseBetter": {
+      "interval": [
+        3.49,
+        4.76
+      ],
+      "mean": 4.13,
+      "n": 4096,
+      "sum": 169.0
+    },
+    "noiseChange": {
+      "interval": [
+        35.41,
+        38.37
+      ],
+      "mean": 36.89,
+      "n": 4096,
+      "sum": 1511.0
+    },
+    "noiseCount": {
+      "interval": [
+        1.95,
+        2.07
+      ],
+      "mean": 2.01,
+      "n": 4096,
+      "sum": 8225.0
+    },
+    "noiseLoss": {
+      "interval": [
+        24.8,
+        27.42
+      ],
+      "mean": 26.11,
+      "n": 4096,
+      "sum": 1069.5
+    },
+    "noiseReverse": {
+      "interval": [
+        28.43,
+        31.14
+      ],
+      "mean": 29.79,
+      "n": 4096,
+      "sum": 1220.0
+    },
+    "noiseRidgeLoss": {
+      "interval": [
+        26.18,
+        30.31
+      ],
+      "mean": 28.25,
+      "n": 2048,
+      "sum": 578.5
+    },
+    "noiseRiverLoss": {
+      "interval": [
+        22.01,
+        25.94
+      ],
+      "mean": 23.97,
+      "n": 2048,
+      "sum": 491.0
+    },
+    "noiseScore": {
+      "interval": [
+        22.58,
+        25.2
+      ],
+      "mean": 23.89,
+      "n": 4096,
+      "sum": 978.5
+    },
+    "noiseWorse": {
+      "interval": [
+        31.44,
+        34.09
+      ],
+      "mean": 32.76,
+      "n": 4096,
+      "sum": 1342.0
+    },
+    "north": {
+      "interval": [
+        48.88,
+        53.86
+      ],
+      "mean": 51.37,
+      "n": 2048,
+      "sum": 1052.0
+    },
+    "open": 0,
+    "runnerBase": {
+      "interval": [
+        50.51,
+        50.98
+      ],
+      "mean": 50.74,
+      "n": 4036,
+      "sum": 2048.0
+    },
+    "runnerBetter": {
+      "interval": [
+        8.02,
+        9.82
+      ],
+      "mean": 8.92,
+      "n": 4036,
+      "sum": 360.0
+    },
+    "runnerChange": {
+      "interval": [
+        21.28,
+        24.36
+      ],
+      "mean": 22.82,
+      "n": 4036,
+      "sum": 921.0
+    },
+    "runnerCount": {
+      "interval": [
+        1.0,
+        1.0
+      ],
+      "mean": 1.0,
+      "n": 4036,
+      "sum": 4036.0
+    },
+    "runnerEligible": {
+      "interval": [
+        98.07,
+        99.0
+      ],
+      "mean": 98.54,
+      "n": 4096,
+      "sum": 4036.0
+    },
+    "runnerLoss": {
+      "interval": [
+        3.46,
+        5.63
+      ],
+      "mean": 4.55,
+      "n": 4036,
+      "sum": 183.5
+    },
+    "runnerReverse": {
+      "interval": [
+        14.8,
+        17.41
+      ],
+      "mean": 16.11,
+      "n": 4036,
+      "sum": 650.0
+    },
+    "runnerRidgeLoss": {
+      "interval": [
+        2.64,
+        6.18
+      ],
+      "mean": 4.41,
+      "n": 2018,
+      "sum": 89.0
+    },
+    "runnerRiverLoss": {
+      "interval": [
+        2.87,
+        6.5
+      ],
+      "mean": 4.68,
+      "n": 2018,
+      "sum": 94.5
+    },
+    "runnerScore": {
+      "interval": [
+        45.09,
+        47.3
+      ],
+      "mean": 46.2,
+      "n": 4036,
+      "sum": 1864.5
+    },
+    "runnerWorse": {
+      "interval": [
+        12.84,
+        14.96
+      ],
+      "mean": 13.9,
+      "n": 4036,
+      "sum": 561.0
+    },
+    "runs": 18432,
+    "winCPU": {
+      "interval": [
+        67.77,
+        70.81
+      ],
+      "mean": 69.29,
+      "n": 4096,
+      "sum": 2838.0
+    }
+  }
+}

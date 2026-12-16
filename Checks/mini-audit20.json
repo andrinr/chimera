@@ -1,0 +1,53 @@
+{
+  "games": 3072,
+  "verified": 61064,
+  "alternatives": 21781,
+  "changedResult": 0,
+  "reversed": 0,
+  "changedReaction": 487,
+  "late": 802,
+  "beforeLate": 803,
+  "earlyEnd": 0,
+  "reserves": 342,
+  "north": 0.5403645833333334,
+  "details": {
+    "Save": [
+      5961,
+      102
+    ],
+    "Guard": [
+      0,
+      0
+    ],
+    "Mirror": [
+      17,
+      9
+    ],
+    "Twin": [
+      0,
+      0
+    ],
+    "Kite": [
+      1718,
+      298
+    ],
+    "Cairn": [
+      950,
+      162
+    ],
+    "Bell": [
+      139,
+      0
+    ]
+  },
+  "scoredNorth": 0.5403645833333334,
+  "unfinished": 0,
+  "turns": 48413,
+  "changedScore": 3,
+  "draws": 118,
+  "byReason": {
+    "direct": 1429,
+    "seals": 1643,
+    "empty": 0
+  }
+}

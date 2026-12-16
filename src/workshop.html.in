@@ -1,0 +1,231 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimera • Mechanical workshop</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102f4b;color:#e8eee8;font:15px/1.45 -apple-system,BlinkMacSystemFont,system-ui,sans-serif}main{display:grid;grid-template-columns:1fr 345px;min-height:100svh}section{position:relative;background:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px),radial-gradient(ellipse at 50% 40%,#294965,#102f4b 77%);background-size:28px 28px,28px 28px,auto;min-height:530px}aside{padding:30px 26px;background:#f6fafc;color:#142e48;overflow:auto}canvas{position:absolute;width:100%;height:100%;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+h1{font:normal 39px/1.1 ui-monospace,monospace;margin:3px 0 12px;letter-spacing:-1.5px}h2{font:normal 27px ui-monospace,monospace;margin:0 0 8px}header,footer{position:absolute;left:5%;right:5%;display:flex;align-items:center;justify-content:space-between;pointer-events:none}header{top:25px}footer{bottom:23px;color:#acbfc0;font-size:13px}header div{letter-spacing:5px;font:21px ui-monospace,monospace;letter-spacing:5px}header span,small,label{font:bold 11px/1.5 system-ui;text-transform:uppercase;letter-spacing:1.5px}header span{color:#95e4d9}label{display:block;margin:14px 0 5px;color:#50636a}small{color:#18736e}button,select,input{font:inherit;width:100%;border-radius:6px;accent-color:#22736a}button,select{padding:9px 11px;color:inherit;background:#fff;border:1px solid #c9d1c8}button{cursor:pointer}button:hover,select:hover{border-color:#158b7c}button.on{color:white;background:#14665e}p{font-size:14px;color:#496165;margin:8px 0 15px}hr{border:0;border-top:1px solid #d0d7ca;margin:20px 0}.line{display:flex;gap:8px;align-items:center}.line>*{flex:1}.stat{display:flex;gap:5px;margin:12px 0}.stat b{flex:1;font-size:13px;text-align:center;border-radius:5px;padding:7px 1px;background:#e2e6d9}.stat b:first-child{background:#f0d9c8;color:#944020}.stat b:nth-child(2){background:#cfe6dd;color:#1b6053}#slots select{margin:3px 0}#tip{min-height:40px}.foot{pointer-events:auto;background:#172e38;color:#e0e6df;border:1px solid #446369;width:auto;font-size:13px}input[type=range]{margin:4px 0}#eye{padding:11px;background:#e9e4d6;border-radius:8px;margin:14px 0}#eye p{margin:6px 0 0;font-size:13px}#eye button{font-size:13px}#eye[hidden],div[hidden]{display:none}#note{max-width:75%}@media(max-width:760px){main{display:block}section{min-height:490px;height:58svh}aside{padding:20px}header div{font-size:17px}header span{font-size:9px}footer{font-size:11px}h1{font-size:32px}}
+@media(min-width:761px){main{height:100svh;min-height:0}section{min-height:0}aside{height:100svh}aside{padding:21px 24px}h1{font-size:34px}hr{margin:14px 0}label{margin:9px 0 3px}}
+h1,h2,header div{font-weight:700}button.on{background:#15578e}</style>
+<main><section><canvas id="scene" aria-label="Rotatable CAD model"></canvas><header><div>CHIMERA</div><span>3D &nbsp; / &nbsp; Workshop</span></header><footer><span id="note">Drag to orbit · Scroll to zoom</span><button class="foot" id="home">Reset view</button></footer></section>
+<aside><small><a id="returnGuide" href="Collection.html#catalog" style="color:inherit">← Field guide</a> &nbsp; / &nbsp; Workshop</small><h1 id="name"></h1><select id="body" aria-label="Choose a model"></select><label for="owner">Player color</label><select id="owner"><option value="north">North · Teal</option><option value="south">South · Copper</option></select><div id="controls"><div id="stats" class="stat"></div><div class="line"><div><label for="hexSeat">Tile</label><select id="hexSeat"><option value="">None</option><option>Plain</option><option>Entry</option><option>Seal</option><option>Water</option><option>Mountain</option></select></div><div><label for="facing">Position</label><select id="facing"><option>Ready</option><option>Lift</option><option>Spent</option><option>Opposite</option><option>Other side</option></select></div></div><p id="rules"></p>
+<div id="eye"><div class="line"><button id="ready">Eye open</button><button id="spent">Eye closed</button></div><p>Close after using Iri’s Act. Reopen at refresh. The eye tracks the ability separately from movement.</p></div>
+<div class="line"><div><label for="atk">Attack</label><input id="atk" type="range" min="0" max="9"></div><div><label for="vit">Vitality</label><input id="vit" type="range" min="0" max="9"></div></div>
+<hr><div id="evoControls"><label for="tier">Graft from a recruit</label><select id="tier"><option value="0">Natural sockets</option><option value="3">Supply one missing force</option></select><p id="evoHelp"></p></div><label id="gradeLabel">Sockets</label><div id="slots"></div><div id="sideBox"><label for="tool">Side rail · one tool</label><select id="tool"></select><div class="line"><button id="toolReady">Ready</button><button id="toolSpent">Turn 90°</button></div><p id="effect"></p></div><p id="tip"></p></div>
+<div id="gate" hidden><label for="life">Nexus health · <output id="lifeRead">15</output></label><input type="range" min="0" max="15" value="15" id="life"><label for="lift">Enemy seal control</label><select id="lift"><option>Low · no seal</option><option>Lift 9 mm</option><option>Turn 90°</option><option>High · holds a seal</option></select><p>A low crown caps each incoming direct hit at one. Update before every strike.</p></div><div id="separate"><label for="gap">Assembly spacing</label><input id="gap" type="range" min="0" max="100" value="0"></div>
+<label for="zoom">Zoom</label><input id="zoom" type="range" min="50" max="220" value="100">
+<hr><small>Local CAD preview</small><p id="details">Built from the exported STL surfaces. Colors are illustrative. Use STEP for dimensions and STL for slicing.</p>
+</aside></main>
+<script>
+const [units,mods,sites,raw,families,forces,affinity,needs,side,stations,tales,bodyForce,editions]=__DATA__, $=x=>document.getElementById(x);
+const cv=$('scene'),ctx=cv.getContext('2d'),cache={},pi=Math.PI;
+let yaw=.39,tilt=.24,eyeAngle=0,eyeGoal=0,loop=0,num=12,anim=0;
+function mesh(key){if(!cache[key])cache[key]=new Int16Array(Uint8Array.from(atob(raw[key]),c=>c.charCodeAt(0)).buffer);return cache[key]}
+function opt(el,str,val){el.add(new Option(str,val))}
+const query=new URLSearchParams(location.search);
+const ed=editions.find(v=>v.name.toLowerCase()===query.get('format'));
+const effectFor=j=>ed?.effects?.[j]||mods[j-1][1];
+if(ed)$('returnGuide').href='index.html?format='+ed.name.toLowerCase()+'#catalog';
+units.forEach((u,i)=>(!ed||ed.creatures.includes(i+1))&&opt($('body'),String(i+1).padStart(2,'0')+'   '+u[0],i+1));
+const pieces=['Plain','Seal','Entry','Nexus','Hatchling','Fit-block','Axle','Dial'];
+pieces.forEach((p,i)=>(!ed||![4,5].includes(i))&&opt($('body'),p,17+i));
+mods.forEach((m,i)=>(!ed||ed.upgrades.includes(i+1))&&opt($('body'),'Upgrade '+(i+1)+' · '+m[0],25+i));
+
+$('body').value=Math.min(48,Math.max(1,+query.get('model')||3));
+if(!$('body').value)$('body').value=3;
+const words=bits=>forces.filter((v,i)=>bits&(1<<i)).join(' + ')||'Common';
+const rear=()=>[2,12,13].includes(num);
+function accept(v,special){
+ if(!v)return true;
+ if(side.includes(v)||(ed&&!ed.upgrades.includes(v)))return false;
+ let missing=needs[v-1]&~affinity[num-1];
+ return special?missing!==0&&!(missing&(missing-1)):!missing
+}
+const bodyPaint=__PAINT__;
+function ink(){return 0xf4f5f6}
+function ownerInk(){return $('owner').value==='south'?0xc95a30:0x238e82}
+function pieceInk(p){return ['Entry','Bastion','Axle','Dial'].includes(p)?ownerInk():['Seal','Spring','Spark'].includes(p)?0xefb536:ink()}
+$('owner').onchange=draw;
+function clipColor(m){return ink(needs[m-1])}
+let twist=0,spin;
+function turnTool(goal){
+ cancelAnimationFrame(spin);
+ function advance(){twist+=Math.sign(goal-twist)*Math.min(.09,Math.abs(goal-twist));draw();if(Math.abs(goal-twist)>.001)spin=requestAnimationFrame(advance)}
+ advance()
+}
+$('toolReady').onclick=()=>turnTool(0);$('toolSpent').onclick=()=>turnTool(-pi/2);
+function toolChange(){
+ cancelAnimationFrame(spin);
+ let j=+$('tool').value;twist=0;
+ $('toolReady').disabled=$('toolSpent').disabled=!j;
+ $('effect').textContent=j?effectFor(j):'Select a tool to try its quarter turn.';
+ if(j)yaw=-stations[num][0]*pi/180*.77;
+ draw()
+}
+$('tool').onchange=toolChange;
+const tier=$('tier');
+function chosenSlot(){return rear()?sites[num-1][1].length-1:0}
+function setSleeve(){
+ let k=+tier.value;
+ if(k){
+  const slot=$('slots').children[chosenSlot()];
+  slot.value=needs.findIndex((v,i)=>accept(i+1,true))+1;
+ }
+ adjust();reset();
+}
+tier.onchange=setSleeve;
+function adjust(){
+ const lv=+tier.value;
+ $('evoHelp').textContent=lv?(rear()?'Face the sleeve backward in the last socket. ':'Face the sleeve forward in the first socket. ')+'Choose an upgrade missing exactly one force.':'Once in drafts 2–'+(ed?.drafts||6)+', a recruit can lend one force to an existing ally. Preview any such pairing here.';
+ $('gradeLabel').textContent=words(affinity[num-1])+(lv?' · Graft on '+(chosenSlot()+1):'');
+ Array.from($('slots').children).forEach((q,k)=>{
+  let special=lv&&k===chosenSlot();
+  for(let o of q.options){
+    const val=+o.value;
+    o.hidden=side.includes(val)||!!(ed&&val&&!ed.upgrades.includes(val));o.disabled=!accept(val,special);
+    if(val)o.textContent=words(needs[val-1])+' · '+mods[val-1][0]+(o.disabled?' ×':'');
+  }
+  if(q.options[+q.value]?.disabled)q.value=0
+ });
+ let m=lv?+$('slots').children[chosenSlot()].value:0;
+ $('tip').textContent=m?effectFor(m):'';
+}
+$('lift').onchange=draw;$('lifeRead').textContent=$('life').value=$('life').max=ed?.health||15;$('life').oninput=()=>{$('lifeRead').textContent=$('life').value;draw()};
+function setup(){
+ num=+$('body').value;const creature=num<=16;$('controls').hidden=!creature;$('separate').hidden=!creature;$('eye').hidden=num!==12;
+ $('name').textContent=creature?units[num-1][0]:num<25?pieces[num-17]:mods[num-25][0];
+ $('slots').replaceChildren();$('tip').textContent='';$('details').textContent=(num>=25?effectFor(num-24)+' ':'')+'Rendered from the STL surfaces. Colors are illustrative. Use STEP for dimensions and STL for slicing.';
+ $('gate').hidden=num!==20;
+ tier.value=0;
+ $('sideBox').hidden=!stations[num];
+ const tool=$('tool');tool.replaceChildren();opt(tool,'Empty rail',0);
+ if(stations[num])for(let j of side)if((!ed||ed.upgrades.includes(j))&&!(needs[j-1]&~affinity[num-1]))opt(tool,mods[j-1][0]+' · '+words(needs[j-1]),j);
+ tool.value=0;twist=0;
+ if(creature){
+ let [n,a,h,s,r]=units[num-1];
+
+ if(ed?.stats[num])[a,h]=ed.stats[num];
+ if(ed?.abilities[num])r=ed.abilities[num];
+ if(ed)$('details').textContent=ed.creatures.includes(num)?ed.name+' starting dials. Only upgrades in this set are shown.':'Full collection preview. This creature is outside '+ed.name+'.';
+ $('atk').value=a;$('vit').value=h;$('rules').innerHTML=r+'<p><i>'+tales[num-1][1]+'</i></p>';
+ for(let j=0;j<s;j++){
+ let sel=document.createElement('select');sel.setAttribute('aria-label','Socket '+(j+1));opt(sel,'Empty socket '+(j+1),0);
+ mods.forEach((m,i)=>opt(sel,m[0],i+1));sel.value=0;
+ sel.onchange=()=>{if(+sel.value)for(let q of $('slots').children)if(q!==sel&&q.value===sel.value)q.value=0;$('tip').textContent=+sel.value?effectFor(sel.value):'';draw()};$('slots').append(sel)}
+ adjust();toolChange();
+ }else if(num>=25)$('details').textContent=(side.includes(num-24)?'Side · ':'Top · ')+families[Math.floor((num-25)/6)]+' · '+words(needs[num-25])+' · '+effectFor(num-24);
+ reset();
+}
+function reset(){yaw=rear()&&+tier.value?-2.72:num>=25?0:.36;tilt=num>=25?pi/2:num===17||num===18||num===19?1.18:num<=16&&seat.value ? .69 : .24;facing.selectedIndex=0;$('zoom').value=100;$('gap').value=0;draw()}
+function toggle(target){eyeGoal=target;cancelAnimationFrame(anim);
+ function turn(){eyeAngle+=Math.sign(target-eyeAngle)*Math.min(.105,Math.abs(target-eyeAngle));draw();if(Math.abs(target-eyeAngle)>.001)anim=requestAnimationFrame(turn)}turn()}
+$('ready').onclick=()=>toggle(0);$('spent').onclick=()=>toggle(pi);
+const seat=$('hexSeat'),facing=$('facing');
+seat.onchange=()=>{tilt=seat.value ? .69 : .24;draw()};
+facing.onchange=draw;
+if(['Plain','Seal','Water','Mountain','Entry'].includes(query.get('tile')))seat.value=query.get('tile');
+$('body').onchange=setup;$('home').onclick=reset;
+for(let id of ['gap','atk','vit','zoom'])$(id).oninput=draw;
+let drag=null;cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]};
+cv.onpointerup=cv.onpointercancel=()=>drag=null;
+cv.onpointermove=e=>{if(!drag)return;yaw+=(e.clientX-drag[0])*.01;tilt=Math.max(-1.56,Math.min(1.57,tilt+(e.clientY-drag[1])*.01));drag=[e.clientX,e.clientY];draw()};
+cv.onwheel=e=>{e.preventDefault();$('zoom').value=+$('zoom').value-e.deltaY*.13;draw()};
+let image,zbuf;
+function draw(){
+ const scale=Math.min(2,devicePixelRatio,1500/Math.max(cv.clientWidth,cv.clientHeight)),W=Math.max(1,Math.round(cv.clientWidth*scale)),H=Math.max(1,Math.round(cv.clientHeight*scale));
+ if(!image||W!==cv.width||H!==cv.height){cv.width=W;cv.height=H;image=ctx.createImageData(W,H);zbuf=new Float32Array(W*H)}
+ let pixels=new Uint32Array(image.data.buffer);pixels.fill(0);zbuf.fill(-1e5);
+ let gap=+$('gap').value/100,c=Math.cos(yaw),s=Math.sin(yaw),ct=Math.cos(tilt),st=Math.sin(tilt),size=+($('zoom').value)/100;
+ let h=num<=16?sites[num-1][0]:0,occupied=Array.from($('slots').children,q=>+q.value);
+ let height=num<=16?15.6+Math.max(meshMax(''+('EB'+num)),h+(+tier.value?38:occupied.some(Boolean)?21:0))+gap*(+tier.value?54:42):40;
+ function meshMax(k){let a=mesh(k),v=0;for(let j=2;j<a.length;j+=3)v=Math.max(a[j],v);return v/500}
+ let cy=num<=16?height/2:num===20?21:num>=25?1.5:meshMax(pieces[num-17])/2;
+ let factor=Math.min(W*.80/(num<=16?49+12*gap:52),H*.78/(num<=16?height+7:51))*size;
+ const floor=num<=16&&seat.value;
+ const lift=floor&&facing.selectedIndex===1?14:0;
+ const heading=([0,0,1,2,3][facing.selectedIndex]||0)*pi/2;
+ if(floor){cy+=lift/2-1;factor=Math.min(W*.80/62,H*.74/(height+lift+18))*size}
+ function render(key,color,tx=0,ty=0,tz=0,rx=0,rz=0,ry=0,az=0){
+  const cz=Math.cos(az),sz=Math.sin(az);
+  const v=mesh(key),ca=Math.cos(rx),sa=Math.sin(rx),cb=Math.cos(rz),sb=Math.sin(rz),cc=Math.cos(ry),sc=Math.sin(ry),p=new Float64Array(9);
+  const pigment=key.startsWith('EB')&&bodyPaint[Number(key.slice(2))-1];
+  if(pigment&&typeof pigment[0]==='string')pigment[0]=Uint8Array.from(atob(pigment[0]),s=>s.charCodeAt(0));
+  let R=color>>16,G=color>>8&255,B=color&255;
+  for(let j=0;j<v.length;j+=9){
+   for(let k=0;k<9;k+=3){
+    let x=v[j+k]/500,y=v[j+k+1]/500,z=v[j+k+2]/500;
+    let u=x*cb-y*sb,t=y*cb+x*sb,b=t*ca-z*sa,a=t*sa+z*ca;
+    const d=u*cc+a*sc;x=d*cz-b*sz+tx;y=d*sz+b*cz+ty;z=a*cc-u*sc+tz-cy;
+    let lateral=x*s+y*c;
+    p[k]=W/2+(x*c-y*s)*factor;p[k+1]=H/2-(z*ct+lateral*st)*factor;p[k+2]=z*st-lateral*ct;
+   }
+   if(key==='Cube'){
+    const dist=Math.max(Math.abs(v[j]+v[j+3]+v[j+6]),Math.abs(v[j+1]+v[j+4]+v[j+7]),Math.abs(v[j+2]+v[j+5]+v[j+8]-4500));
+    [R,G,B]=dist<4250?[45,48,42]:[255,232,171]
+   }
+   let [x,y,z,X,Y,Z,U,V,T]=p,dx=X-x,dy=Y-y,dz=(Z-z)*factor,ex=U-x,ey=V-y,ez=(T-z)*factor;
+   let nz=dx*ey-dy*ex;if(nz>=-.00001)continue;
+   let nx=dy*ez-dz*ey,ny=dz*ex-dx*ez,len=Math.hypot(nx,ny,nz);
+   let light=(-.49*nx-.77*ny+.42*nz)/-len;
+   let m=.39+.57*Math.max(0,light)+.14*Math.max(0,-nz/len)+.15*(1+nz/len)**3;
+   if(pigment)m=Math.max(.24,(m-.69)*1.38+.67);
+   let spec=42*Math.pow(Math.max(0,(.3*nx+.46*ny-.831*nz)/len),18);
+   let col=0xff000000|Math.min(255,B*m+spec)<<16|Math.min(255,G*m+spec)<<8|Math.min(255,R*m+spec);
+   if(pigment){
+    // The one-byte face map follows the same STL triangle order as this mesh.
+    const mark=pigment[0][j/9];
+    if(mark){
+     const c=pigment[mark];
+     col=0xff000000|Math.min(255,(c&255)*m+spec)<<16|Math.min(255,((c>>8)&255)*m+spec)<<8|Math.min(255,(c>>16)*m+spec)
+    }
+   }
+   let x0=Math.max(0,Math.ceil(Math.min(x,X,U))),x1=Math.min(W-1,Math.floor(Math.max(x,X,U)));
+   let y0=Math.max(0,Math.ceil(Math.min(y,Y,V))),y1=Math.min(H-1,Math.floor(Math.max(y,Y,V)));
+   for(let yy=y0;yy<=y1;yy++){
+    let aa=((x0-x)*ey-(yy-y)*ex)/nz,bb=((yy-y)*dx-(x0-x)*dy)/nz;
+    for(let xx=x0;xx<=x1;xx++,aa+=ey/nz,bb-=dy/nz){
+     if(aa<-.00001||bb<-.00001||aa+bb>1.00001)continue;
+     let at=xx+yy*W,dep=z+aa*(Z-z)+bb*(T-z);
+     if(dep>zbuf[at]){pixels[at]=col;zbuf[at]=dep}
+    }
+   }
+  }
+ }
+ if(num<=16){
+ if(floor)render(floor,pieceInk(floor),0,0,-2.1);
+ c=Math.cos(yaw+heading);s=Math.sin(yaw+heading);cy-=lift;
+ let a=+$('atk').value,v=+$('vit').value,base=15.6+gap*20;
+ $('stats').innerHTML='<b>Attack '+a+'</b><b>Vitality '+v+'</b><b>'+occupied.length+' top socket'+(occupied.length===1?'':'s')+'</b>';
+ $('spent').className=eyeGoal?'on':'';$('ready').className=eyeGoal?'':'on';
+ render('Axle',ownerInk());render('Dial',ownerInk(),0,0,2.4+gap*7,0,-v*pi/5);render('Dial',ownerInk(),0,0,8.8+gap*14,0,-a*pi/5);
+ render('EB'+num,ink(bodyForce[num-1]),0,0,base);
+ let tool=+$('tool').value;
+ if(tool&&stations[num]){
+  const [deg,z]=stations[num],az=deg*pi/180;
+  for(const [key,depth,rx,rz,color] of [['RailShoe',13.4,-pi/2,0,ink()],['ES'+tool,13.7+gap*6,pi/2,twist,clipColor(tool)],['RailPin',17.2+gap*13,-pi/2,0,ink()]])
+   render(key,color,(depth+gap*10)*Math.sin(az),-(depth+gap*10)*Math.cos(az),base+z,rx,rz,0,az);
+  $('toolSpent').className=twist<-.75?'on':'';$('toolReady').className=twist<-.75?'':'on'
+ }
+ if(num===12){render('EyeShutter',ink(),0,-13.55-8*gap,base+28,pi/2,eyeAngle);render('EyePin',ink(),0,-17.25-17*gap,base+28,-pi/2)}
+ occupied.forEach((m,i)=>{
+ if(+tier.value&&i===chosenSlot()){
+  const sign=rear()?-1:1,az=sign===1?0:pi,sy=sites[num-1][1][i],z=base+h+gap*14;
+  render(rear()?'GRear':'GFront',ink(),0,sy+sign*1.55,z,pi/2,0,0,az);
+  if(m)render('ES'+m,clipColor(m),0,sy+sign*(-1.85+1.55),z+16.4+gap*16,pi/2,0,0,az);
+ }else if(m)render('ES'+m,clipColor(m),0,sites[num-1][1][i]+1.55,base+h+gap*(14+i*4),pi/2)});
+ }else if(num>=25)render('ES'+(num-24),clipColor(num-24),0,side.includes(num-24)?0:-4,0);
+ else if(num===20){const k=$('lift').selectedIndex;render('Spindle',ink());render('Health',ink(),0,0,1.6,0,-Number($('life').value)*pi/8);render('Bastion',ownerInk(),0,0,7.7);render('Crown',ink(),0,0,[33,42,42,40][k],pi,0,0,k>=2?pi/2:0)}
+ else render(pieces[num-17],pieceInk(pieces[num-17]));
+ ctx.putImageData(image,0,0);
+}
+setup();
+if(num<=16&&query.get('evolve')==='3'){tier.value=3;setSleeve()}
+const startClip=+query.get('top');
+if(num<=16&&startClip>0&&startClip<=24&&accept(startClip,false)&&!+tier.value){
+ let first=$('slots').children[0];first.value=startClip;first.onchange()
+}
+if(num<=16&&+query.get('part')>0&&+query.get('part')<=24){
+ const m=+query.get('part'),special=!!+tier.value;
+ if(side.includes(m)&&stations[num]&&!(needs[m-1]&~affinity[num-1])){$('tool').value=m;toolChange()}else if(accept(m,special)){
+ const sel=$('slots').children[special?chosenSlot():0];sel.value=m;sel.onchange()
+ }}
+window.onresize=draw;
+</script></html>

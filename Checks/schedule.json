@@ -1,0 +1,234 @@
+[
+ {
+  "printer": "A1",
+  "queue": [
+   {
+    "name": "White/Case-01.stl",
+    "image": "art/bed-White-Case-01.png",
+    "counts": {
+     "Figures": 1
+    },
+    "hours": 19.690277777777776,
+    "grams": 243.58520000000001,
+    "layer": "0.2"
+   },
+   {
+    "name": "White/Detail-01.stl",
+    "image": "art/bed-White-Detail-01.png",
+    "counts": {
+     "14-Kite": 1,
+     "08-Cairn": 1,
+     "07-Burr": 1,
+     "09-Sola": 1,
+     "12-Iri": 1,
+     "17-Siege-Horn": 1,
+     "13-Yarrow": 1,
+     "15-Scree": 1,
+     "01-Osa": 1,
+     "02-Veyr": 1,
+     "03-Tessel": 1,
+     "14-Venom-Gland": 1,
+     "04-Pip": 1,
+     "05-Twill": 1,
+     "06-Orun": 1,
+     "10-Rusk": 1,
+     "11-Keel": 1,
+     "16-Blood-Siphon": 1,
+     "16-Tarn": 1,
+     "15-Spiked-Shell": 1,
+     "21-Beacon": 1,
+     "08-Reflexes": 1,
+     "20-Long-Antennae": 1,
+     "13-Fangs": 1,
+     "09-Regrowth": 1,
+     "04-Hooked-Tail": 1,
+     "Pin": 5,
+     "23-Mending-Sac": 1,
+     "22-Relic-Clasp": 1,
+     "03-Burrow-Plate": 1,
+     "Spindle": 2,
+     "12-Shield-Fan": 1,
+     "Health": 1
+    },
+    "hours": 18.255,
+    "grams": 131.4776,
+    "layer": "0.16"
+   },
+   {
+    "name": "White/Case-02.stl",
+    "image": "art/bed-White-Case-02.png",
+    "counts": {
+     "Field": 1
+    },
+    "hours": 15.300555555555556,
+    "grams": 178.52584,
+    "layer": "0.2"
+   },
+   {
+    "name": "White/Field-01.stl",
+    "image": "art/bed-White-Field-01.png",
+    "counts": {
+     "Water": 6,
+     "Lock": 4,
+     "Mountain": 6,
+     "Plain": 4
+    },
+    "hours": 7.252777777777778,
+    "grams": 43.93712,
+    "layer": "0.2"
+   },
+   {
+    "name": "White/Field-02.stl",
+    "image": "art/bed-White-Field-02.png",
+    "counts": {
+     "Plain": 16,
+     "Used": 4
+    },
+    "hours": 6.571111111111111,
+    "grams": 44.67616,
+    "layer": "0.2"
+   },
+   {
+    "name": "White/Field-03.stl",
+    "image": "art/bed-White-Field-03.png",
+    "counts": {
+     "Plain": 12,
+     "Venom": 16,
+     "Lead": 1
+    },
+    "hours": 5.045555555555556,
+    "grams": 35.1491,
+    "layer": "0.2"
+   },
+   {
+    "name": "White/Case-04.stl",
+    "image": "art/bed-White-Case-04.png",
+    "counts": {
+     "Keeper": 1
+    },
+    "hours": 4.081388888888889,
+    "grams": 29.1742,
+    "layer": "0.2"
+   },
+   {
+    "name": "White/Detail-02.stl",
+    "image": "art/bed-White-Detail-02.png",
+    "counts": {
+     "Health": 1,
+     "02-Swift-Limbs": 1,
+     "18-Pack-Crest": 1,
+     "10-Second-Heart": 1,
+     "Sleeve": 2,
+     "05-Root-Spurs": 1,
+     "07-Armor": 1,
+     "06-Ferry-Saddle": 1,
+     "Crown": 2,
+     "01-Wings": 1,
+     "24-Echo-Bell": 1,
+     "Hatchling": 4,
+     "Shoe": 4,
+     "11-Mirror-Scales": 1,
+     "Shutter": 1,
+     "19-Twin-Heads": 1,
+     "Fit-block": 1
+    },
+    "hours": 3.2647222222222223,
+    "grams": 21.70334,
+    "layer": "0.16"
+   },
+   {
+    "name": "White/Case-03.stl",
+    "image": "art/bed-White-Case-03.png",
+    "counts": {
+     "Cover": 1
+    },
+    "hours": 3.091111111111111,
+    "grams": 46.47012,
+    "layer": "0.2"
+   }
+  ],
+  "elapsed": 84.0525
+ },
+ {
+  "printer": "P1 or X1",
+  "queue": [
+   {
+    "name": "Teal/Field-01.stl",
+    "image": "art/bed-Teal-Field-01.png",
+    "counts": {
+     "Entry": 6,
+     "Axle": 8,
+     "Dial": 5
+    },
+    "hours": 5.678055555555556,
+    "grams": 47.55782,
+    "layer": "0.2"
+   },
+   {
+    "name": "Teal/Field-02.stl",
+    "image": "art/bed-Teal-Field-02.png",
+    "counts": {
+     "Dial": 11
+    },
+    "hours": 3.04,
+    "grams": 27.96134,
+    "layer": "0.2"
+   },
+   {
+    "name": "Teal/Detail-01.stl",
+    "image": "art/bed-Teal-Detail-01.png",
+    "counts": {
+     "Bastion": 1
+    },
+    "hours": 0.7611111111111111,
+    "grams": 5.54876,
+    "layer": "0.16"
+   },
+   {
+    "name": "Copper/Field-01.stl",
+    "image": "art/bed-Copper-Field-01.png",
+    "counts": {
+     "Entry": 6,
+     "Axle": 8,
+     "Dial": 5
+    },
+    "hours": 5.678055555555556,
+    "grams": 47.55782,
+    "layer": "0.2"
+   },
+   {
+    "name": "Copper/Field-02.stl",
+    "image": "art/bed-Copper-Field-02.png",
+    "counts": {
+     "Dial": 11
+    },
+    "hours": 3.04,
+    "grams": 27.96134,
+    "layer": "0.2"
+   },
+   {
+    "name": "Copper/Detail-01.stl",
+    "image": "art/bed-Copper-Detail-01.png",
+    "counts": {
+     "Bastion": 1
+    },
+    "hours": 0.7611111111111111,
+    "grams": 5.54876,
+    "layer": "0.16"
+   },
+   {
+    "name": "Gold/Field-01.stl",
+    "image": "art/bed-Gold-Field-01.png",
+    "counts": {
+     "Seal": 3,
+     "Spring": 2,
+     "Spark": 6
+    },
+    "hours": 1.8055555555555556,
+    "grams": 11.291220000000001,
+    "layer": "0.2"
+   }
+  ],
+  "elapsed": 21.930555555555557
+ }
+]

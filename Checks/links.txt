@@ -1,0 +1,18 @@
+Plain mm 39.74 45.888 3.0
+Entry mm 39.74 45.888 3.0
+Water mm 39.74 45.888 3.0
+Mountain mm 39.74 45.888 3.0
+Seal mm 39.74 45.888 3.0
+0 straight side clear
+1 diagonal inserts vertically, blocks 0.85 mm separation at fixed height
+2 diagonal inserts vertically, blocks 0.85 mm separation at fixed height
+3 straight side clear
+4 diagonal inserts vertically, blocks 0.85 mm separation at fixed height
+5 diagonal inserts vertically, blocks 0.85 mm separation at fixed height
+59 tiles linked by 96 diagonal seams, 192 dovetails. 180 degree rotations and flips preserve outline.
+(-53.9, 51.3) 10 tiles. Vertical insertion envelope clear.
+(-11.049999999999997, 51.3) 10 tiles. Vertical insertion envelope clear.
+(31.800000000000004, 51.3) 10 tiles. Vertical insertion envelope clear.
+(-53.9, 1.5999999999999943) 10 tiles. Vertical insertion envelope clear.
+(-11.049999999999997, 1.5999999999999943) 10 tiles. Vertical insertion envelope clear.
+(31.800000000000004, 1.5999999999999943) 9 tiles. Vertical insertion envelope clear.

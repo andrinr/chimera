@@ -1,0 +1,15 @@
+CHIMERA 0.15    /    Side snap trial
+
+The replacement shoes and side sockets go together. Versions through 0.14 have a vertical rail. The pins, rotating tools, base dials, top upgrades and packing locations are unchanged.
+
+Print Trial-plate.stl once for all four pieces on one small plate. With the tall socket behind the row, the shoes from left to right are Light, Standard and Firm. Keep the three samples in order after removal. The individual files are for separate reprints.
+
+Print Socket.stl upright and each shoe flat as supplied at 100% in mm. Use the same filament, machine and profile planned for the figure and shoe. The two slender arms must be separate from the center, with open relief slots. Check the pocket roofs for sag or stray support. The reference geometry uses a 0.4 mm nozzle. Avoid scaling these interfaces.
+
+Fit the plain shoe before installing a pin. Face the two hooks down. Line up the central square boss and press inward. Remove by gripping the plate evenly and pulling straight out. Discard a part if an arm cracks, whitens or remains bent. Start with Light, then try Standard. Use Firm only if needed. Avoid levering on a hook or on the creature. Test at least ten swaps and check that the tool stays put during a move.
+
+Light, Standard and Firm use nominal hook interference of 0.14, 0.23 and 0.31 mm per side, respectively. These are geometry variants. They do not specify a release force. The production plates use Standard. Substitute the chosen shoe on all relevant plates if necessary.
+
+Build one module for each side upgrade. Pass the pin through the rotor from the decorative side. Seat the shaft about 4.95 mm into the shoe, leaving 0.30 mm free on each face of the wheel. Test 50 quarter-turns. Bond only the fixed tip inside the shoe once the clearance is right. Keep adhesive out of the wheel and spring slots. Let the bond set before pulling on the assembly. Support the creature and pull evenly at the hub and plate, never by a wingtip. A neighboring figure may need to be moved aside. Leave all top clips fitted.
+
+CAD checks cover seated clearances, assumed spring deflection, and horizontal travel past the upper clips. Print tolerances, bending stress, removal force, pin retention and fatigue still need a physical trial.

@@ -1,0 +1,37 @@
+.effectIcon{display:inline-block;vertical-align:middle;flex:none;width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.effectName,#cards .effectName{display:inline-flex;align-items:center;gap:5px;vertical-align:middle;color:#16598e;font:700 14px/1.35 var(--mono);white-space:nowrap;margin-right:7px}
+.effectName.kwHeal,.effectName.kwReady,.effectName.kwSave,.effectName.kwReturn{color:#006e61}
+.effectName.kwAttack,.effectName.kwHit,.effectName.kwStrike{color:#a13a15}
+.effectName.kwShift,.effectName.kwMove,.effectName.kwDash,.effectName.kwCross{color:#514695}
+.effectRow{display:block;margin-top:9px;text-align:left;padding:9px 0 0;border-top:1px solid #bfd3e2;width:100%}
+.effectRow .when,#cards .effectRow .when{display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap;font:700 11px/1.35 var(--mono);text-transform:uppercase;letter-spacing:.04em;color:#435e73;margin-bottom:5px}
+.effectRow .when .effectIcon{height:12px;width:12px;margin-right:0}
+.effectRow .pay,#cards .effectRow .pay{font:700 11px/1.4 var(--mono);color:#714306;background:#ffebbf;padding:1px 5px;border-radius:2px;text-transform:none;letter-spacing:0}
+.effectLine{display:block;line-height:1.45;font-size:14px}.effectLine>span:last-child{vertical-align:middle}
+#cards .effectRow{margin:0}#cards .effectName{font-size:13px}
+.effKey,.abilityExample{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:14px 20px;margin:12px 0 18px}
+.effKey>div{display:grid;gap:4px;align-content:start;font-size:14px}
+.abilityExample{gap:1px;background:var(--line);border:1px solid var(--line)}
+.abilityExample>div{padding:16px;background:white}
+.abilityExample .effectRow{margin:0;border:none;padding:0}
+.abilityExample .effectName{display:flex;font-size:17px;margin:9px 0 3px}
+#abilityLesson{margin:10px 0 20px}#abilityLesson p{margin:6px 0}
+#abilityLesson details{padding:10px 0}
+#abilityLesson h3{margin-bottom:6px;font-size:21px}
+.turnActions .effectIcon,#actionButtons .effectIcon{margin-right:6px}
+#details .effectRow{font-size:13px}.effectKeyTitle{margin-top:12px;font:700 13px var(--mono)}
+#choices .effectLine{font-size:13px}
+.lessonTabs{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0 0}
+.lessonTabs button[aria-pressed=true] .effectName{color:white}
+.lessonTabs .effectName{margin:0}
+#choices .reaction>.effectIcon{float:right;color:#016f66}
+#choices .reaction label{margin-right:0}
+#choices .reaction .effectIcon+label{padding-top:0}
+#details .effectRow{border:0;margin:4px 0;padding:2px 0}
+#details .effectLine{font-size:13px}
+.turnActions li .effectIcon{color:var(--blue)}
+.bio details+details{margin-top:10px}
+@media(max-width:540px){.lessonTabs button{padding:8px}.lessonTabs .effectName{font-size:13px}}
+.turnKey{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));gap:1px;border:1px solid var(--line);background:var(--line)}
+.turnKey>div{background:#fff;padding:10px 13px;font-size:14px;line-height:1.4}
+.turnKey b{display:flex;align-items:center;gap:7px;font:700 15px var(--mono);color:#155789;margin-bottom:4px}

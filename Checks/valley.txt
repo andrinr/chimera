@@ -1,0 +1,2 @@
+[ 196560, 56736, 42048, 42048, 20880 ] unique mirrored boards checked against WASM. All 2,246 chain and seal placements have full dry routes.
+26 pickup events restored, 12 grafts with a legal recruit

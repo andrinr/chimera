@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chimera · Game table</title><link rel="stylesheet" href="play.css?v=31"><link rel="stylesheet" href="keywords.css?v=31"><link rel="stylesheet" href="table.css?v=31"></head><body>
+<header>
+<a id="guideBack" target="_blank" rel="noopener" href="index.html#lab" title="Return to the field guide"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 11V29L20 38 4 29V11Z M4 11 12 20 20 13 28 20 36 11M4 29 12 20 20 27 28 20 36 29M20 2V13M20 27V38"/><circle cx="20" cy="20" r="3"/></svg>CHIMERA</a>
+<div class="bar-title"><span id="mode">Replay</span><span id="seed"></span></div>
+<button id="helpBoard">Rules</button><button id="guideButton">Field guide ↗</button><button id="newGame">＋ New game</button></header>
+<main>
+<section class="arena" aria-label="Game board">
+<div class="scorebar"><div id="score"></div><div id="round"></div></div>
+<div id="roundTracker" aria-label="Round progress"><div id="steps"></div><div id="turnLine" role="status"></div></div>
+<div id="viewport">
+<div id="pan"><div id="flatBoard" aria-label="Tactical board"><div id="hexLayer"></div><div id="pieceLayer" aria-hidden="true"></div></div></div>
+<button id="enlarge" aria-label="Enlarge board" title="Enlarge board">＋</button>
+<div id="squads" hidden><div id="tealList" role="group" aria-label="North creatures"></div><div id="copperList" role="group" aria-label="South creatures"></div></div>
+
+</div>
+<div id="keyStrip"><a id="sheetLink" target="_blank" hidden>Quick rules ↗</a><a id="roundLink" target="_blank" href="index.html#rounds">Round guide ↗</a><button id="openKey" aria-haspopup="dialog">Legend &amp; rules</button></div>
+<div class="readout" role="status"><div id="fallback"></div><div id="tileInfo"></div></div>
+<div class="transport">
+<div class="row"><button id="first" aria-label="Go to start" title="Go to start">↤</button><button id="back" title="Previous event" aria-label="Previous event">‹</button><button id="play" class="major">Play</button><button id="next" title="Next event" aria-label="Next event">›</button><span id="event"></span><input id="line" type="range" min="0" value="0" aria-label="Match timeline">
+<select id="speed" aria-label="Playback speed"><option value=".5">½×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+<div class="chapters"><small>Rounds</small><div id="ticks"></div></div>
+</div></section>
+<aside><nav id="panels" aria-label="Match controls"><button data-page="turn" aria-pressed="true">Turn</button><button data-page="units">Pieces</button><button data-page="timeline">Timeline</button><button id="expandPanel" aria-label="Expand controls" aria-expanded="false">⌃</button></nav>
+<div id="roster" hidden></div>
+<div id="library"><label for="game">Replay library</label><select id="game"></select></div>
+<div id="matchInfo" hidden></div>
+<div id="choices" hidden></div>
+<div id="status" aria-live="polite"><small id="phase"></small><div id="who"></div><div id="story"></div></div>
+<div id="command"><small>Continue from here</small>
+<div class="duo"><button id="north">Take over North</button><button id="south">Take over South</button></div>
+<div class="tools"><button id="undoTurn" hidden>Undo choice</button><button id="finishLine" title="Play both sides for up to 30 rounds, then pause" hidden>Simulate ahead</button><button id="original" hidden>Original replay</button></div></div>
+<div class="intel"><small>On the board</small><div id="details"></div></div>
+<div class="trend"><small>Nexus lead</small><span>North above · South below</span><svg role="img" aria-label="Nexus health difference over time" id="plot" viewBox="0 0 220 62" preserveAspectRatio="none"></svg></div>
+<details class="keys"><summary>Controls &amp; symbols</summary><p>Choose a ready creature, then tap a destination or Stay. Pick one action from that hex or choose Skip action. Open Pieces for its abilities and equipment. The sword shows current Attack and the heart shows remaining Vitality. Use + to enlarge the board, drag to pan and press Fit to see it all. The violet outline marks the selection. Teal bases belong to North and copper bases to South. Gold marks seals and pickups. Painted features hint at forces. Fire is raspberry, Nature leaf green, Stone violet and Wind sky blue.</p><p>≈ Water · ▲ Mountain · ϟ Spark · + Spring · Gold hex for a seal.</p><p>Press Space to play or pause and ← → to step through events. Choose a round to jump back. Taking over leaves the original recording intact.</p></details>
+</aside></main>
+<dialog id="legend" aria-labelledby="legendTitle"><div class="pickerHead"><h2 id="legendTitle">Board legend</h2><button id="closeKey" aria-label="Close legend">×</button></div>
+<h3>Reading the board</h3><p>Read the ribbon from left to right for Attack, name and remaining Vitality. Fitted upgrades sit directly on the miniature. In Pieces, open a creature and turn it to see each mount. A check means spent. Tap a highlighted hex or Stay, then choose an action. A solid dot means an action is available. A white ring means you can only skip after moving there. A lightning bolt means the move uses your action. A red outline and crossed swords mark an enemy you may battle. Red numbers show damage taken before any save or recovery. Tap a target to see both outcomes. Choose Skip action to pass. Nothing happens until you confirm.</p><h3>Tiles and pickups</h3><div class="keyGrid" id="tileKey"></div>
+<h3>One turn · one ready creature</h3><p>Stay or move up to two hexes. Orun normally moves one. Choose one action below. Then take your pickup and pass play.</p><p>In Mini, refresh to 1 spark each. In Medium, refresh to 2. Add unused map sparks from last round. Spend regular sparks first, then older pickups. A pickup collected after acting cannot pay for that action.</p><div id="turnKey"></div><h3>Board highlights</h3><div class="keyGrid" id="moveKey"></div>
+<h3>Equipment and salvage</h3><p>During each draft round you may fit one new or saved upgrade to a compatible ally. This is free. You can’t voluntarily unequip or swap parts. Reserves don’t get a free fit. In the full collection, Relic Clasp also lets you spend an action to fit a supply part to an adjacent ally.</p><h3>At zero Vitality</h3><p>At 0 or −1, you may discard one unlocked fitted upgrade to stay at 1. You can discard an unlocked Second Heart to survive at 2 even below −1. Otherwise remove the creature and leave its remaining parts on the hex. A sacrificed part is discarded. Tap a ↺ marker to see dropped parts. Either player can salvage them.</p><h3>Reading an ability</h3><p>Read the timing, then the effect and its target. <b>Act</b> spends your action. <b>React</b> is a choice during either player’s turn. <b>Always</b> stays in effect. ϟ is the spark cost.</p><div id="tableKey"></div><p><b>Teal is North. Copper is South.</b> The heart shows remaining Vitality. The large numbers at the top show Nexus health. The six lightning counters show each team’s sparks, unclaimed pickups in gold and the bank in gray. A check marks a spent creature. A turned tool stays used until next round, even after salvage.</p>
+<p><b>Attack</b> is the damage dealt in battle. <b>Vitality</b> is how much damage a creature can take. Each bar segment is one point. Match all the forces on a part and find a free mount of the indicated type.</p></dialog>
+<dialog id="picker" aria-label="Choose from the draft"><div class="pickerHead"><h2 id="pickerTitle"></h2><button id="dismiss" aria-label="Close selection">×</button></div><div id="cards"></div></dialog>
+<dialog id="setupMatch" aria-label="New match"><form id="startForm"><small>Chimera &nbsp; / &nbsp; Solo play</small><h1>New match</h1>
+<div class="pair"><label>Play as<select id="side"><option value="0">North · teal</option><option value="1">South · copper</option></select></label>
+<label>Opponent<select id="style"><option value="3">Balanced</option><option value="0">Nexus rush</option><option value="1">Seal keeper</option><option value="2">Hunter</option></select></label></div>
+<p id="explain" class="muted"><b>Four forces · 15 Nexus health</b><br>Six drafts. Take a top clip or a side tool. The tool turns once per round. Hold a seal to strike at full strength. Once per player, a recruit can lend a force to an older ally during the normal fit. Each side has one reserve from round seven.</p>
+<label>Format<select id="format"><option value="0">Full collection · 59 tiles</option><option value="400001">Mini · 23 tiles</option><option value="400002">Medium · 41 tiles</option></select></label><label id="seedRow"><span id="seedLabel">Valley number</span><input id="gameSeed" type="number" min="0" max="358271" required></label><div class="shuffle"><button id="randomBoard" type="button">Shuffle board ↻</button><a id="designLink" href="Collection.html#valley" target="_top">Design a valley ↗</a></div>
+<p class="muted">No time limit. Choose your own reactions, sacrifices and free steps. Auto play handles them for you.</p>
+<div class="row"><button type="button" id="cancelMatch">Cancel</button><button class="major">Start match →</button></div></form></dialog>
+<script src="layouts.js?v=31"></script><script src="boards.js?v=31"></script><script src="bands.js?v=31"></script><script src="terrain.js?v=31"></script><script src="replay-data.js?v=31"></script><script src="agent-games.js?v=31"></script><script src="draft-games.js?v=31"></script><script src="playtest-games.js?v=31"></script><script src="rematches.js?v=31"></script><script src="abilities.js?v=31"></script><script src="kit.js?v=31"></script><script src="engine.js?v=31"></script><script src="match.js?v=31"></script><script src="print-icons.js?v=31"></script><script src="keywords.js?v=31"></script><script src="pair-games.js?v=31"></script><script src="figures-data.js?v=31"></script><script src="figures.js?v=31"></script><script src="replay.js?v=31"></script><script src="play.js?v=31"></script><script src="motion.js?v=31"></script><script src="table.js?v=31"></script></body></html>

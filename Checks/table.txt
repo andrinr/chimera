@@ -1,0 +1,14 @@
+All 16 creatures, hatchling and 24 upgrades rendered, including four turned side tools.
+{
+  positions: 1946,
+  cells: 28625,
+  commands: 39048,
+  choices: 7401,
+  waitOnly: 12306,
+  dash: 8451,
+  burrow: 467,
+  both: 51,
+  grafts: 71,
+  dupes: 0
+}
+{ battles: 215, groups: 14, distinct: 9, stays: 27 }

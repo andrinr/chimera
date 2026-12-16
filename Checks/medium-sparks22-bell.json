@@ -1,0 +1,178 @@
+{
+  "rows": [
+    {
+      "version": 4,
+      "n": 2048,
+      "rounds": 7.6552734375,
+      "turns": 33.05224609375,
+      "spent": 11.10791015625,
+      "used": 134,
+      "stored": 1523,
+      "redeem": 87,
+      "lead": 1572,
+      "comeback": 751,
+      "north": 1009,
+      "draw": 13,
+      "changed": 0
+    }
+  ],
+  "counted": {
+    "Salvage": {
+      "games": 1205,
+      "available": 1507,
+      "triggers": 2017
+    },
+    "Yarrow heal": {
+      "games": 1152,
+      "available": 1432,
+      "triggers": 2484
+    },
+    "Burr lock": {
+      "games": 424,
+      "available": 714,
+      "triggers": 638
+    },
+    "Scree pull": {
+      "games": 1309,
+      "available": 1855,
+      "triggers": 2472
+    },
+    "Hooked Tail swap": {
+      "games": 291,
+      "available": 806,
+      "triggers": 386
+    },
+    "Mending Sac": {
+      "games": 318,
+      "available": 925,
+      "triggers": 505
+    },
+    "Iri ready": {
+      "games": 1442,
+      "available": 1572,
+      "triggers": 3533
+    },
+    "Save": {
+      "games": 2017,
+      "available": 2017,
+      "triggers": 10465
+    },
+    "Shield Fan": {
+      "games": 130,
+      "available": 206,
+      "triggers": 159
+    },
+    "Mirror Scales": {
+      "games": 61,
+      "available": 61,
+      "triggers": 87
+    },
+    "Twin Heads": {
+      "games": 116,
+      "available": 116,
+      "triggers": 135
+    },
+    "Kite step": {
+      "games": 306,
+      "available": 951,
+      "triggers": 352
+    },
+    "Cairn follow": {
+      "games": 55,
+      "available": 504,
+      "triggers": 57
+    },
+    "Echo Bell": {
+      "games": 6,
+      "available": 6,
+      "triggers": 6
+    },
+    "Dash": {
+      "games": 2047,
+      "available": 2048,
+      "triggers": 12008
+    },
+    "Burrow": {
+      "games": 473,
+      "available": 1333,
+      "triggers": 501
+    },
+    "Graft": {
+      "games": 1595,
+      "available": 1595,
+      "triggers": 2044
+    },
+    "Reserve": {
+      "games": 526,
+      "available": 526,
+      "triggers": 644
+    },
+    "Water": {
+      "games": 1136,
+      "available": 2048,
+      "triggers": 2058
+    },
+    "Mountain": {
+      "games": 1356,
+      "available": 2048,
+      "triggers": 2843
+    },
+    "Spring": {
+      "games": 1438,
+      "available": 1438,
+      "triggers": 2082
+    },
+    "Map spark": {
+      "games": 1561,
+      "available": 1561,
+      "triggers": 2368
+    },
+    "Sola return": {
+      "games": 1628,
+      "available": 1628,
+      "triggers": 1628
+    },
+    "Strike": {
+      "games": 1696,
+      "available": 1973,
+      "triggers": 5912
+    },
+    "Battle": {
+      "games": 2046,
+      "available": 2048,
+      "triggers": 23246
+    }
+  },
+  "seen": {
+    "Scree": 1916,
+    "Keel": 2002,
+    "Orun": 2041,
+    "Veyr": 1994,
+    "Cairn": 1603,
+    "Sola": 1946,
+    "Tessel": 1873,
+    "Tarn": 1897,
+    "Yarrow": 1599,
+    "Burr": 850,
+    "Iri": 1732,
+    "Kite": 1475
+  },
+  "equip": {
+    "Reflexes": 1943,
+    "Swift Limbs": 1960,
+    "Spiked Shell": 942,
+    "Hooked Tail": 838,
+    "Armor": 2037,
+    "Regrowth": 1735,
+    "Burrow Plate": 1374,
+    "Second Heart": 1747,
+    "Siege Horn": 1120,
+    "Mirror Scales": 526,
+    "Fangs": 1980,
+    "Mending Sac": 1164,
+    "Shield Fan": 646,
+    "Echo Bell": 563,
+    "Wings": 1202,
+    "Twin Heads": 507
+  }
+}

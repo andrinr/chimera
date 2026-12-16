@@ -1,0 +1,16 @@
+PASS A used pair of Wings cannot be refreshed by changing owners
+PASS Shield Fan cannot guard twice through salvage
+PASS Burr’s lock follows a salvaged part through dusk
+PASS Kite cannot take a free step after a winning Nexus strike
+PASS Cairn cannot move the same ally twice with a swap
+PASS Echo Bell can secure a seal before checking strike damage
+PASS Iri can ready herself once, on a seal, without taking consecutive turns
+PASS Sola waits for a free entry and returns only once, spent
+PASS Ordinary sacrifice stops at −1. Second Heart also saves below −1
+PASS A full creature leaves its spring. A shifted ally does not collect a spark
+PASS Yarrow cannot spend a pickup before ending her turn
+PASS No seal caps Siege Horn too, and dusk can bring both Nexuses to zero
+PASS Mini and Medium pay for Dash and Act. A saved pickup expires after one refresh
+PASS Guard splits the preview and a dropped part stays on the correct hex
+PASS A save spends a part while preserving raw damage and leaving no salvage
+28 preview / commit pairs identical

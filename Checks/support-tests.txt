@@ -1,0 +1,9 @@
+{
+  iri: 2767,
+  yarrow: 9170,
+  selfIri: 561,
+  selfYarrow: 3834,
+  farIri: 1420,
+  farYarrow: 3377,
+  repeat: 138
+}

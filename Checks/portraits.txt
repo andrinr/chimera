@@ -1,0 +1,5 @@
+Guide/dist/art/glaze/south 16 renders passed
+Guide/dist/art/glaze 1 renders passed
+Guide/dist/art/glaze 48 renders passed
+Guide/dist/art 78 renders passed
+Contact shadow verified for all 16 full collection and 12 porcelain creatures.

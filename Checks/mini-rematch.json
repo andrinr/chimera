@@ -1,0 +1,43 @@
+{
+  "games": 3072,
+  "verified": 61070,
+  "alternatives": 22245,
+  "changedResult": 70,
+  "reversed": 59,
+  "changedReaction": 512,
+  "late": 803,
+  "beforeLate": 806,
+  "earlyEnd": 0,
+  "reserves": 342,
+  "north": 0.5403645833333334,
+  "details": {
+    "Save": [
+      5963,
+      102
+    ],
+    "Guard": [
+      0,
+      0
+    ],
+    "Mirror": [
+      17,
+      9
+    ],
+    "Twin": [
+      0,
+      0
+    ],
+    "Kite": [
+      1848,
+      336
+    ],
+    "Cairn": [
+      959,
+      166
+    ],
+    "Bell": [
+      139,
+      0
+    ]
+  }
+}
