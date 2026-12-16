@@ -35,6 +35,9 @@ def trials():
                     d=read(base/('STL/'+key+'.stl'));v=d['v'].reshape(-1,3)
                     v[:,:2]+=[x,y]-(v.min(0)[:2]+v.max(0)[:2])*.5
                     v*=scale
+                    # The packed STL view has a 50-byte stride. reshape can copy.
+                    d["v"][:]=v.reshape(-1,3,3)
+                    assert np.array_equal(d["v"].reshape(-1,3), v)
                     lo,hi=v.min(0)[:2],v.max(0)[:2]
                     assert np.abs(v[:,:2]).max()<=100
                     for l,h in bounds:assert np.any((hi+3<l)|(h+3<lo))
@@ -42,7 +45,7 @@ def trials():
                 whole=np.concatenate(parts)
                 f.writestr(f'{int(scale*100)}pct/{kind}.stl',b'Chimera fit trial, already scaled. Import at 100 percent.'.ljust(80)+struct.pack('<I',len(whole))+whole.tobytes())
         f.writestr('Read me.txt','''Use one scale folder at a time. Both folders already have their intended size. Import at 100% in millimeters. These extra trial plates can each use one color. Check the slice including first layer, supports under the bodies, empty channels and readable numbers.
-1. Print Joints at 0.20 mm. Put the two straight edges together on the plain and mountain. Lower the water hex into both zigzag edges. Try 20 assemblies. Lift straight up to separate. If any corner jams or turns white, stop. Verify the axle seats and rotates between the four indexed positions by lifting it. Push the base sideways gently and check whether the tile separates.
+1. Print Joints at 0.16 mm. Put the two straight edges together on the plain and mountain. Lower the water hex into both zigzag edges. Try 20 assemblies. Lift straight up to separate. If any corner jams or turns white, stop. Verify the axle seats and rotates between the four indexed positions by lifting it. Push the base sideways gently and check whether the tile separates.
 2. Print Mechanisms at 0.16 mm. Use the axle from step 1 with the two dials, Tessel, Armor and a Wings assembly. Check dial legibility, free rotation, clip grip, pin retention and tool motion. Remove Armor before trying the Locator. Repeat with the other folder to compare. Keep different scales separate.
 3. These are prototypes. The 80 percent models scale all the fit allowances too. A successful trial does not check every mechanism. The full production plate set is 100 percent. No machine commands are included.''')
 if __name__=='__main__':report();trials()
