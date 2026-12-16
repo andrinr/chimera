@@ -6,3 +6,4 @@ __pycache__/
 *.gcode
 *.gcode.3mf
 node_modules/
+/Mini-case/

@@ -1,0 +1,9 @@
+Loaded 96
+4560 pairs checked 206 bounding overlaps tested as solids
+Lift 1.5
+Lift 3.8
+Lift 7
+Lift 12
+Lift 20
+Lift 29
+Overlaps 0

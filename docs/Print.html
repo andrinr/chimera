@@ -5,9 +5,11 @@
 </style></head><body><header><nav><a href="./">CHIMERA</a><a href="index.html#printing">Field guide</a><a href="replay.html">Play ↗</a></nav></header>
 <main><small>0.22 &nbsp; / &nbsp; BAMBU STUDIO</small><h1>Check the fit before printing</h1>
 <p>Start with one socket and three snap clips. Check the fit on the same printer and spool you plan to use for the creatures. These designs have passed digital checks and still need a physical trial.</p>
+<p><a href="Plates.html">View all 20 plate layouts ↗</a> &nbsp; · &nbsp; <a href="Plates.html#mini-case">Mini packing guide ↗</a></p>
 <section><label for="model">Printer · 0.4 mm nozzle</label><div id="controls"><select id="model"><option value="A1">Bambu Lab A1</option><option value="P1S">Bambu Lab P1S</option><option value="P1P">Bambu Lab P1P</option><option value="X1C">Bambu Lab X1 Carbon</option><option value="X1">Bambu Lab X1</option></select><a class="btn" id="pack" href="Chimera-A1.zip" download>Download A1 projects ↓</a></div>
 <p id="lead" role="status"></p>
 Open the matching 3MF as a project. Check the printer, plate and filament in Bambu Studio, slice again and inspect Preview. Use one spool per plate and keep the layout at 100%. The ZIP contains 18 editable projects with no sliced print job.</section>
+<section><b>Mini travel case · separate download</b><p>Two additional plates make the base, removable tray and lid. The ZIP includes all five printer profiles. Open only the two projects in your printer’s folder. For Medium, use the full-size case in the main printer pack.</p><a href="Mini-case.zip" download>Download Mini case ↓</a></section>
 <h2>Five test plates</h2><ol>
 <li><b>Side snap</b> · With the socket behind the row, the shoes run Light, Standard, Firm from left to right. Start with Light. Try Standard for ten swaps. Stop if it jams, cracks or turns white. The game plates use Standard.</li>
 <li><b>Tile joints</b> · Lower the water tile into the two adjoining tiles. Repeat 20 times. Seat the axle in four directions. The tile should stay down when you lift the axle.</li>
@@ -29,6 +31,6 @@ pack.href='Chimera-'+pr+'.zip';pack.textContent='Download '+pr+' projects ↓'
 document.querySelector('#lead').textContent='Start with Test-01-Side-snap.3mf · '+duration(filtered[0].minutes)+' · '+filtered[0].grams+' g'
 document.querySelector('#results').innerHTML=['Test','Mini','Medium','Case'].map((key,i)=>{
 const list=filtered.filter(q=>q.plate.startsWith(key)),total=k=>list.reduce((a,b)=>a+Number(b[k]),0)
-return '<section><h2>'+['Extra samples','Mini · complete game','Medium · add to Mini','Optional travel case'][i]+'</h2><p><strong>'+duration(total('minutes'))+' · '+Math.round(total('grams'))+' g</strong> · '+list.length+' plates</p><table><thead><tr><th>Plate / supports</th><th>Parts</th><th>Time</th><th>PLA</th></tr></thead><tbody>'+list.map(q=>'<tr><td>'+q.plate.slice(key.length+1).replaceAll('-',' ')+'<small>'+q.support+'</small></td><td>'+q.parts+'</td><td>'+duration(q.minutes)+'</td><td>'+q.grams+' g</td></tr>').join('')+'</tbody></table></section>'}).join('')}
+return '<section><h2>'+['Extra samples','Mini · complete game','Medium · add to Mini','Full-size travel case'][i]+'</h2><p><strong>'+duration(total('minutes'))+' · '+Math.round(total('grams'))+' g</strong> · '+list.length+' plates</p><table><thead><tr><th>Plate / supports</th><th>Parts</th><th>Time</th><th>PLA</th></tr></thead><tbody>'+list.map(q=>'<tr><td>'+q.plate.slice(key.length+1).replaceAll('-',' ')+'<small>'+q.support+'</small></td><td>'+q.parts+'</td><td>'+duration(q.minutes)+'</td><td>'+q.grams+' g</td></tr>').join('')+'</tbody></table></section>'}).join('')}
 selector.onchange=render;render()
 </script></main></body></html>

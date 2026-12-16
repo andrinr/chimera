@@ -24,4 +24,4 @@ def diagram(slug):
     <div class="box-grid"><div class="layers">{shot(slug+"-case",slug.title()+" game and four case parts in packing order")}{marks}</div>
     <div class="parts-sheet"><div class="group">{buttons}</div>{sheets}</div></div>
     <p><b>For travel</b> · Remove the top clips and lower both crowns. {parking} Seat the retainer tips down. The case fits the full collection, so pad unused wells and gaps above short stacks before adding the foam sheet and straps.</p>
-    <div class="actions"><a href="Travel-case.zip">Four case files ↓</a><a href="Collection.html#pack">Full packing guide ↗</a><a href="#printing">Print plan ↓</a></div></div>'''
+    <div class="actions"><a href="Travel-case.zip">Full-size case files ↓</a><a href="Collection.html#pack">Full packing guide ↗</a><a href="#printing">Print plan ↓</a></div></div>'''

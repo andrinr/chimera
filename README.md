@@ -19,7 +19,10 @@ Start with Mini. In the linked position Kite can battle either Orun or Sola. Sel
 
 **[Bambu Studio projects and slice checks](https://andrinr.github.io/chimera/Print.html)** are available for the A1, P1P, P1S, X1 and X1 Carbon. Start with the matching side snap project. Each pack contains five sample plates, five Mini plates, four Medium additions and four optional case parts. These editable projects include support settings. Verify your printer and filament before slicing. The sample layouts in this repository supersede the original 0.22 tile tests.
 
-The [Mini pack](https://andrinr.github.io/chimera/Mini.zip) contains five plates. Keep those pieces and add the four [Medium upgrade plates](https://andrinr.github.io/chimera/Medium.zip) to expand. The [travel case](https://andrinr.github.io/chimera/Travel-case.zip) is optional and sized for the larger collection. Pad empty positions before transporting the smaller sets.
+The [Mini pack](https://andrinr.github.io/chimera/Mini.zip) contains five plates. Keep those pieces and add the four [Medium upgrade plates](https://andrinr.github.io/chimera/Medium.zip) to expand. [Inspect every plate](https://andrinr.github.io/chimera/Plates.html) in angled or top view.
+
+- **Mini** · The separate [Mini case download](https://andrinr.github.io/chimera/Mini-case.zip) includes two plates per printer, STL and STEP files and a [packing guide](https://andrinr.github.io/chimera/Plates.html#mini-case). The base, lift-out tray and lid fit all 93 pieces in 163 × 137 × 64.4 mm. Provide two flat elastic bands up to 9 mm wide. Test the fit before carrying the set.
+- **Medium** · Use the [full-size case](https://andrinr.github.io/chimera/Travel-case.zip). Pad empty positions before transport.
 
 Test the [side snap](https://andrinr.github.io/chimera/Side-fit.zip) and [100% tile and mechanism samples](https://andrinr.github.io/chimera/Tile-tests.zip) with the intended filament first. Check support removal, socket fit, wheel rotation and tile release by hand. The files are prototypes. Physical fit and durability still need testing.
 
@@ -41,6 +44,8 @@ Open [the local guide](http://127.0.0.1:8396/). GitHub Pages serves the same fil
 - [Guide](Guide) contains the interface source. [docs](docs) contains the built game, guide, images and downloads.
 - [Checks](Checks) contains collision checks, gameplay trials and test results. [Development notes](DEVELOPMENT.md) include earlier design iterations. Use the current field guide for rules.
 - [Expansion notes](EXPANSIONS.md) describe how to extend the piece set.
+
+To regenerate the Mini case solids, plate meshes and packing list, run `python src/mini_case.py` and then `python src/check_mini_case.py` in the CAD environment. The files go into `Mini-case/`. The checker tests the assembled STEP solids and six lid lift positions.
 
 Run the browser logic checks with Node.js from the repository root.
 
